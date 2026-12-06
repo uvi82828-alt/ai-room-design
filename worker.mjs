@@ -125,6 +125,23 @@ export default {
       if (path === '/api/pay/plan' && request.method === 'GET') return json({plan:'free', remaining:0, plans:[]});
       if (path === '/api/pay/status' && request.method === 'GET') return json({keysBound:false,mode:'test'});
       if (path === '/api/generations' && request.method === 'POST') return json({error:'sign_in_required',detail:'Sign in is required before requesting a replacement.'},401);
+      if (path === '/api/_site/events' && request.method === 'POST') {
+        let data;
+        try { data = await request.json(); } catch { return json({error:'invalid_input'},422); }
+        const name = data?.name, eventPath = data?.path, props = data?.props ?? {};
+        // Payment outcomes can only be recorded by a verified server-side payment callback.
+        if (['purchase','checkout_started','checkout_completed','refund'].includes(name)) return json({error:'server_event_only'},400);
+        if (typeof name !== 'string' || !/^[a-z][a-z0-9_]{0,63}$/.test(name) || typeof eventPath !== 'string' || !eventPath.startsWith('/') || eventPath.length > 2048 || !props || typeof props !== 'object' || Array.isArray(props)) return json({error:'invalid_input'},422);
+        let serialized;
+        try { serialized = JSON.stringify(props); } catch { return json({error:'invalid_input'},422); }
+        if (serialized.length > 8192) return json({error:'invalid_input'},422);
+        if (!env.DB) return json({error:'storage_unavailable'},503);
+        const id = 'evt_' + Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(16).padStart(2,'0')).join('');
+        try {
+          await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,eventPath,serialized,new Date().toISOString(),typeof data.sid === 'string' ? data.sid.slice(0,128) : null).run();
+          return json({id,stored:true});
+        } catch { return json({error:'storage_unavailable'},503); }
+      }
       if (path === '/api/_site/contact' && request.method === 'POST') {
         let data;
         try { data = await request.json(); } catch { return json({error:'invalid_input'},422); }

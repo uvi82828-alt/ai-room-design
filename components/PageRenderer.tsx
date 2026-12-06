@@ -11,6 +11,7 @@ import { shareCard } from "../lib/share-card";
 // stays pinned and only reads the map.
 import { nativeRoutes } from "./native/registry";
 import { PageViewTracker } from "./native/PageViewTracker";
+import { AnalyticsTags } from "./AnalyticsTags";
 
 function isPlaceholderHost(host: string): boolean {
   return /\.example(?:\.com)?$/i.test(host) || host.endsWith(".example");
@@ -418,6 +419,7 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
         {/* Nothing is stamped around the page: the skip link, the preview
             notice, sign-in, checkout, analytics and ads are the site's own
             code (owner 2026-11-20); QA measures each outcome. */}
+        <AnalyticsTags />
         <PageViewTracker />
         {NativeInterior ? <NativeInterior route={route} content={content} config={pageConfig(renderConfig)} /> : null}
       </body>

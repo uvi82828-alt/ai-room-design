@@ -648,7 +648,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "analyticsTags": {},
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -905,5 +904,8 @@
   "freeFirstLaunch": {
     "reason": "plan_not_ready",
     "deferred": []
+  },
+  "analyticsTags": {
+    "ga4": "G-BL2PRNB1P1"
   }
 }

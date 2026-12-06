@@ -15,6 +15,7 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Product decisions
+- 2026-12-06 · Maker chose build: In the one shared contact-message component used on / and /contact/, put data-jtbd-action on the actual enabled type=submit Send message button (not the contain — why: Both QA failures reproduce on the current version (2/2 each): the shared contact-message surface now exists on both routes after the previous build, but its actual submit action cannot be discovered. This is a rendered control/instrumentati (from run_c40345f7-0e9-infra-qa)
 - 2026-12-06 · Maker chose build: Render a single reusable contact-message component with data-capability="contact-message" on both /contact/ and a discoverable section of / below the photo work — why: The approved PRD places support on /contact/, and a working form is actually rendered there, but inspection of the deployed DOM finds no [data-capability] anywhere. The platform's fixed Chromium/WebKit real-use probe searches / for contact- (from run_edd5e1aa-b1e-infra-qa)
 - 2026-12-06 · 首版只交付本机读图、单件框选、同图对照及导出；不得把框选冒充家具替换或声称已验证像素锁定。 — why: PRD 竞争对照 T1/T3、工具验收与冻结完成标准明确真实替换待设备和质量实测；差异承诺中的替换及像素锁定是后续验证目标，不是可凭空补出的首版结果。 (from run_edd5e1aa-b1e-infra-qa)
 
@@ -23,4 +24,4 @@ _(none yet)_
 - 2026-12-05 · 冻结首页明确只提供原照框选、同图对照，不生成替换图；关于页方法段却声称显示家具概念替换。设计和实现不得把框选画成生成结果，须在构建前纠正该句。 — why: copy-freeze 首页 heroText、comparison-examples 与 /about/ method-and-limits 直接冲突，且 PRD 禁止未验证替换。 (from run_71090d00-07a-design)
 
 ## Lessons
-_(none yet)_
+- 2026-12-06 · 共享联系表单在首页与联系页都必须把真正提交按钮标为 data-jtbd-action，不能只标表单容器。 — why: 两条路由已有 contact-message 表面，但验收探针均找不到 Send message 动作而超时；确认必须等服务端接受后才显示。 (from run_c40345f7-0e9-infra-qa)

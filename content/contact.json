@@ -1,0 +1,37 @@
+{
+  "title": "AI Room Design | Contact — Support",
+  "description": "Contact AI Room Design about a room comparison, missing feature, privacy request or account question using the message form.",
+  "h1": "Contact AI Room Design",
+  "heroText": "Write to AI Room Design through the message form on this page. Describe what you need help with so the owner can investigate your question.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "working-support",
+      "title": "What to include",
+      "body": "For a result that looks wrong, describe the furniture item, what the comparison showed and what you expected; avoid sending a private room photo unless it is necessary for your request. For a missing feature, explain the job you were trying to finish. For a privacy or deletion request, say which information you want addressed and how the owner can identify the relevant message or account. Read the [photo privacy policy](/privacy/) for the distinction between a free local result and information you send through this form."
+    },
+    {
+      "id": "support-boundary",
+      "title": "What we cannot resolve",
+      "body": "The owner cannot certify furniture dimensions, verify product stock or make purchasing decisions for you. Check the physical item and your room independently; the [site's method and limits](/about/) explain what the comparison can show. For questions about permitted photo use, see the [terms of use](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://site.example/contact/"
+      }
+    ]
+  }
+}

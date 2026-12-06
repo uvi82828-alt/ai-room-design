@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06T06:05:35.401Z",
+  "assets": {
+    "/images/about-method.png": {
+      "path": "/images/about-method.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#373737",
+        "#292929",
+        "#9a9a9a",
+        "#454545",
+        "#a3a3a3"
+      ],
+      "contentDescription": "Black-and-white view of a chair in front of a dark doorway, with horizontal wall strips and a tiled floor.",
+      "subjectTags": [
+        "chair",
+        "doorway",
+        "interior",
+        "tiled floor",
+        "black and white"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T06:05:35.401Z",
+      "sourceEtag": "18c330cb91b6ad81d9a8dd1e4f285e8f"
+    },
+    "/images/contact-room.png": {
+      "path": "/images/contact-room.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#292a28",
+        "#181a19",
+        "#010a0c",
+        "#0a171b",
+        "#0a222a"
+      ],
+      "contentDescription": "A woman sits on a sofa holding a furniture swatch, with patterned cushions, a large table lamp, and a window nearby.",
+      "subjectTags": [
+        "woman",
+        "sofa",
+        "furniture swatch",
+        "lamp",
+        "living room"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T06:05:35.401Z",
+      "sourceEtag": "06d80e0c1ac016f2ea8b0d986728c111"
+    },
+    "/images/pricing-room.png": {
+      "path": "/images/pricing-room.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#191412",
+        "#231b19",
+        "#bea47c",
+        "#84786e",
+        "#a5a59a"
+      ],
+      "contentDescription": "A person seated on a sofa holds a phone with a solid green screen; shelves, cushions, and plants are visible in the living room.",
+      "subjectTags": [
+        "person",
+        "phone",
+        "green screen",
+        "sofa",
+        "living room"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T06:05:35.401Z",
+      "sourceEtag": "414f74a3fb003b84db08bdc9f88d9743"
+    },
+    "/images/room-comparison.png": {
+      "path": "/images/room-comparison.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#c5b5a5",
+        "#998575",
+        "#a59584",
+        "#757679",
+        "#b8b6b9"
+      ],
+      "contentDescription": "A dining area with a glass table and four chairs beside an open tiled walkway leading toward a sofa and entry door.",
+      "subjectTags": [
+        "dining area",
+        "table",
+        "chairs",
+        "walkway"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T06:05:35.401Z",
+      "sourceEtag": "4e239dfd4869c2795ca8f74de8590a0f"
+    },
+    "/images/room-guide.png": {
+      "path": "/images/room-guide.png",
+      "width": 976,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#171717",
+        "#090907",
+        "#292725",
+        "#221b18",
+        "#5d6557"
+      ],
+      "contentDescription": "A living room with a gray sofa, small round table, brick walls, and a large window overlooking trees.",
+      "subjectTags": [
+        "living room",
+        "sofa",
+        "window",
+        "brick wall"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 83,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T06:05:35.401Z",
+      "sourceEtag": "96f8b55cc6270799858a76c89db66aa2"
+    },
+    "/images/room-limits.png": {
+      "path": "/images/room-limits.png",
+      "width": 1880,
+      "height": 1254,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#aaa8a6",
+        "#827c75",
+        "#7d7972",
+        "#58534c",
+        "#78736b"
+      ],
+      "contentDescription": "A view through a doorway toward part of a light-colored sofa, side table, wall mirror, and rug.",
+      "subjectTags": [
+        "doorway",
+        "sofa",
+        "mirror",
+        "rug"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 89,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T06:05:35.401Z",
+      "sourceEtag": "774da81657f6c0fb9c3d50c2ecebf41b"
+    },
+    "/images/room-wide.png": {
+      "path": "/images/room-wide.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#878787",
+        "#7a7979",
+        "#c6c7c6",
+        "#989695",
+        "#666867"
+      ],
+      "contentDescription": "A wide view of an open-plan living room and kitchen with a sofa, orange chair, island, wood floor, and white walls.",
+      "subjectTags": [
+        "living room",
+        "kitchen",
+        "sofa",
+        "chair",
+        "wood floor"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T06:05:35.401Z",
+      "sourceEtag": "04333045559e5aea33a8ce6390fc0557"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-06T06:05:35.401Z"
+  }
+}

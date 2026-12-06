@@ -1,0 +1,48 @@
+{
+  "title": "AI Room Design | About the Site",
+  "description": "About AI Room Design: learn how a single furniture change is compared with your room photo, what the result can show and who runs the site.",
+  "h1": "About AI Room Design",
+  "heroText": "AI Room Design is for people deciding whether one furniture change suits a room they already have. Compare a concept against your original photo before making a purchase decision.",
+  "ctas": [
+    {
+      "label": "Compare a furniture change",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "method-and-limits",
+      "title": "How the comparison works",
+      "body": "The tool reads a room photo on your device and lets you mark one area, then compares the marked area with the original photo. It does not generate a furniture replacement. The free comparison runs on your own device; that photo is not uploaded for the free result. Lighting and wall lines in a photograph can make an apparent fit misleading: use the image to consider a choice, not to measure clearance. See [how the photo comparison works](/) before trying your own room."
+    },
+    {
+      "id": "scope",
+      "title": "What it leaves out",
+      "body": "This is a visual comparison of one furniture change, not a full room layout redesign or a guarantee that a particular design style or item will fit. Check actual dimensions and access before buying furniture. For the handling of your original photo, read the [photo privacy policy](/privacy/)."
+    },
+    {
+      "id": "operator",
+      "title": "Who runs the site",
+      "body": "AI Room Design is an independent site run by its owner. To flag an unexpected comparison or ask about the site, [write through the contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

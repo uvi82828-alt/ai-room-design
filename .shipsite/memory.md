@@ -1,0 +1,25 @@
+# Site memory
+
+<!-- site-memory/1 -->
+
+What this site's agents (the engineer, its repairs, the designer and the maker) decided and learned, so a mistake fixed once stays fixed.
+Every build, repair and design run reads it first. It is your file: edit, add or delete any line, and add sections of your own.
+One line per entry: `- date · what — why: reason (from where)`.
+An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
+
+## Owner decisions
+- 2026-11-30 · 只用业主的 ChatGPT 订阅（GPT）额度继续做这个网站；额度用完就立刻停下，不重试，也不切换到 Grok 或其他模型账号，等业主通知后再继续。 — owner's words: "继续使用GPT额度做，用完即停，不要使用grok额度" — examples, not rules: 额度一用完就立即停止; 不要使用grok额度; 先暂停吧，额度消耗太快了 — why: 业主两次明确要求控制额度，并点名不要使用 Grok。 (from dijiang:turn_dab723a4be724a0eae94)
+- 2026-11-29 · 本项目只使用当前模型账号；额度一旦用完，立即停止，不重试、不切换到其他模型账号，等业主再次通知。 — owner's words: "额度恢复了，请继续，用完即停止，不要切换grok" (from dijiang:turn_61fe32c7f8af48088761)
+
+## Never do
+_(none yet)_
+
+## Product decisions
+_(none yet)_
+
+## Open issues
+- 2026-12-06 · 首页草图手机选文件按钮从468像素开始，且就绪态误将图库照片当访客结果；构建必须把选文件移至首屏上半部、只用用户上传照片作为结果，并移除重复主按钮。 — why: 首屏渲染实测；冻结文案明确不生成替换图，图库照片只能作为正文情境图。 (from run_ed502892-78d)
+- 2026-12-05 · 冻结首页明确只提供原照框选、同图对照，不生成替换图；关于页方法段却声称显示家具概念替换。设计和实现不得把框选画成生成结果，须在构建前纠正该句。 — why: copy-freeze 首页 heroText、comparison-examples 与 /about/ method-and-limits 直接冲突，且 PRD 禁止未验证替换。 (from run_71090d00-07a-design)
+
+## Lessons
+_(none yet)_

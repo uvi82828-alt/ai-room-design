@@ -1,0 +1,16 @@
+{
+  "name": "AI Room Design",
+  "short_name": "AI Room Design",
+  "description": "Compare one furniture change in your room photo while keeping the rest of the room in view.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#d8e7e5",
+  "theme_color": "#d8e7e5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

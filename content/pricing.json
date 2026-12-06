@@ -1,0 +1,122 @@
+{
+  "title": "AI Room Design Pricing | Free Now, Starter Planned",
+  "description": "AI room design pricing: compare the free local photo workspace with planned Starter monthly and yearly options. Paid replacement and checkout are not available yet.",
+  "h1": "AI Room Design Pricing",
+  "heroText": "The free workspace is for comparing a marked piece of furniture with your original room photo. Starter is intended for people who want a concept replacement, but paid editing is not available and no payment is taken today.",
+  "ctas": [
+    {
+      "label": "Compare my photo for free",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans and availability",
+      "body": "Monthly billing is the planned default; annual billing is an alternative for the same Starter plan. The amounts below describe a proposed offer, not a purchase available today.",
+      "items": [
+        {
+          "title": "Free · $0",
+          "body": "Available now. Compare one marked furniture item with the original photo on your device. No sign-in required; no replacement image is generated. [Try the free comparison](/)."
+        },
+        {
+          "title": "Starter · monthly · coming soon",
+          "body": "Planned for shoppers comparing a few pieces: one concept replacement at a time, 40 replacements per month, up to 5 items per project. Proposed first payment $4.99 for the first month for new customers only; regular $9.99/month afterward. No checkout is open."
+        },
+        {
+          "title": "Starter · yearly · coming soon",
+          "body": "The same planned replacement allowance for longer-running projects. Proposed $8.25/month equivalent, billed $99 yearly; about 17% less than twelve regular monthly payments of $9.99. No checkout is open."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What each option does",
+      "body": "The free workspace is available; replacement options remain proposed until the editing result can be verified.",
+      "table": {
+        "caption": "Current free access and proposed Starter access",
+        "columns": [
+          "Capability",
+          "Free now",
+          "Starter planned"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Original-photo comparison",
+              "Available on your device",
+              "Included with planned editing"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "original-photo-comparison",
+            "observedAt": "2026-11-30"
+          },
+          {
+            "cells": [
+              "Concept furniture replacement",
+              "Not available",
+              "Planned, one item at a time"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "concept-replacement",
+            "observedAt": "2026-11-30"
+          },
+          {
+            "cells": [
+              "Unselected parts of photo",
+              "Original photo shown",
+              "Preservation is a target, not a verified guarantee"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "unselected-area",
+            "observedAt": "2026-11-30"
+          }
+        ],
+        "lastCheckedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "For an individual billing question, [write to us](/contact/)."
+    },
+    {
+      "id": "trust",
+      "title": "Before you decide",
+      "body": "Review the [current terms](/terms/) before using the site."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I cancel a Starter subscription?",
+      "answer": "Starter subscriptions have not launched. If billing opens, renewal terms and cancellation instructions will be presented before a purchase."
+    },
+    {
+      "question": "Can I request a refund?",
+      "answer": "There are no purchases to refund today. Any future refund policy must be published before paid checkout opens."
+    },
+    {
+      "question": "When will my replacement allowance begin?",
+      "answer": "It has not begun: concept replacements are not available yet. A launch date has not been set."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Pricing",
+        "item": "https://site.example/pricing/"
+      }
+    ]
+  }
+}

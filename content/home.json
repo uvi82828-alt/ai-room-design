@@ -1,0 +1,97 @@
+{
+  "title": "AI Room Design | Free Room Photo Comparison",
+  "description": "AI room design starts with your room photo. Compare one marked furniture item with the original for free on your device; actual replacement is not available yet.",
+  "h1": "AI Room Design for One Furniture Change",
+  "heroText": "Use your room photo to mark one piece of furniture and compare that area with the original photo. This free, no-sign-in comparison runs on your device; it does not create a replacement image. For planned replacement access, see [pricing and availability](/pricing/).",
+  "ctas": [
+    {
+      "label": "Compare my room photo",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See how this works",
+      "href": "/about/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "photo-guide",
+      "title": "Start with your photo",
+      "body": "A room photo with the furniture fully visible makes it easier to identify the item you want to change. Frame the surrounding floor and walls as well: those reference points help you judge whether a proposed change would belong in this room rather than an imagined one.",
+      "steps": [
+        {
+          "title": "Choose a useful view",
+          "body": "Photograph the room from a position that shows the item and the space around it. A sofa photographed straight on tells you about color against the wall; a wider view also shows the walkway and nearby furniture placement. Keep the doors and windows in frame if you want to refer back to their positions."
+        },
+        {
+          "title": "Check what the camera hides",
+          "body": "Dark corners, objects in front of the furniture, and cropped legs leave less visible evidence of the original arrangement. If the photo is hard to read, take another with more even lighting before comparing a different piece. A clearer photograph helps you assess the existing room, but it cannot supply dimensions."
+        },
+        {
+          "title": "Mark a single item",
+          "body": "Choose the furniture you are considering changing rather than the whole scene. The free workspace shows your marked area alongside the original; it does not require a new design style or a written brief. Need to know what happens to your image? Read [how room photos are handled](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "comparison-examples",
+      "title": "Compare what stays put",
+      "body": "The useful before and after question is whether the proposed furniture would work with the room you already have. Today the workspace provides the original-photo comparison needed to examine one marked item; it does not produce an after image.",
+      "items": [
+        {
+          "title": "A sofa against a wall",
+          "body": "Look at the wall lines behind the sofa and the gap between its edge and the nearest doorway. These details help you describe what a future concept replacement should preserve. A different color may look attractive while an altered doorway would make the comparison misleading."
+        },
+        {
+          "title": "A chair beside a window",
+          "body": "Notice where daylight falls in the original and how the chair overlaps the window frame. The photo can help you compare visual balance, but a photograph alone cannot tell you whether a chair will physically fit in that spot."
+        },
+        {
+          "title": "A table near a walkway",
+          "body": "The visible floor around the table helps you spot the space you would want to retain. If another object hides its legs, the image gives less information about furniture placement. Compare the clear parts of the scene instead of treating hidden space as confirmed."
+        },
+        {
+          "title": "Style variations later",
+          "body": "Different upholstery, wood tones, or silhouettes could change the character of the same corner without changing your room layout. Those style variations are a future concept task, not outputs this free comparison produces. No illustrated example should be mistaken for a result generated from your photo."
+        }
+      ]
+    },
+    {
+      "id": "layout-limits",
+      "title": "Know the visual limits",
+      "body": "This is a visual decision aid, not a measurement of fit. The intended replacement keeps the unselected room recognizable, but actual furniture replacement and its fidelity have not been verified or opened here.",
+      "items": [
+        {
+          "title": "Original details matter",
+          "body": "Wall lines and the floor boundary are checkpoints when judging a future edit. If they move in an example, do not use that example to decide what to buy. The existing photo remains the reference for the space."
+        },
+        {
+          "title": "No measured scale",
+          "body": "Camera angle and lens distortion can make a piece appear larger or smaller than it is. Check the seller's dimensions and measure the room before ordering. This site does not provide construction or installation advice."
+        },
+        {
+          "title": "No guaranteed replacement",
+          "body": "A watermark-free preview today means an unobstructed view of your original image, not a generated furniture image. See [the current plans](/pricing/) for the distinction between available and planned work."
+        },
+        {
+          "title": "When the photo cannot answer",
+          "body": "Heavy occlusion may conceal the area you want to evaluate. Retake the photo rather than relying on invented detail. For a result that looks wrong, [describe the photo conditions and expected result](/contact/) without attaching a private image unless you choose to share it."
+        }
+      ]
+    },
+    {
+      "id": "back-to-tool",
+      "title": "Compare your room photo",
+      "body": "Return to the photo workspace to inspect the item in the room you have."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AI Room Design",
+    "applicationCategory": "DesignApplication",
+    "description": "Free local comparison of one marked furniture item against its original room photo; no replacement image is generated."
+  }
+}

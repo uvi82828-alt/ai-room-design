@@ -1,0 +1,16 @@
+{
+  "available": [
+    "/images/about-method.png",
+    "/images/contact-room.png",
+    "/images/pricing-room.png",
+    "/images/room-comparison.png",
+    "/images/room-guide.png",
+    "/images/room-limits.png",
+    "/images/room-wide.png",
+    "/images/vision-manifest.json",
+    "/images/entities/original-photo-comparison.svg",
+    "/images/entities/concept-replacement.svg",
+    "/images/entities/unselected-area.svg"
+  ],
+  "missing": []
+}

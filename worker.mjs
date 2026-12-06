@@ -114,6 +114,29 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const path = new URL(request.url).pathname;
+    if (path.startsWith('/api/')) {
+      const json = (body, status = 200) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+      if (path === '/api/auth/config' && request.method === 'GET') return json({sign_in_ready: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET)});
+      if (path === '/api/auth/google/start' && request.method === 'GET') {
+        if (!env.GOOGLE_CLIENT_ID || !env.GOOGLE_CLIENT_SECRET) return request.headers.get('Accept')?.includes('text/html') ? Response.redirect(new URL('/contact/', request.url), 302) : json({error:'google_auth_not_configured'},409);
+        return json({error:'google_auth_not_configured'},409);
+      }
+      if (path === '/api/pay/plan' && request.method === 'GET') return json({plan:'free', remaining:0, plans:[]});
+      if (path === '/api/pay/status' && request.method === 'GET') return json({keysBound:false,mode:'test'});
+      if (path === '/api/generations' && request.method === 'POST') return json({error:'sign_in_required',detail:'Sign in is required before requesting a replacement.'},401);
+      if (path === '/api/_site/contact' && request.method === 'POST') {
+        let data;
+        try { data = await request.json(); } catch { return json({error:'invalid_input'},422); }
+        const email = typeof data?.email === 'string' ? data.email.trim() : '';
+        const message = typeof data?.message === 'string' ? data.message.trim() : '';
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 || message.length < 3 || message.length > 10000) return json({error:'invalid_input'},422);
+        if (!env.DB) return json({error:'storage_unavailable'},503);
+        try { await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,email,message,created_at) VALUES (?,?,?,?)').bind(crypto.randomUUID(),email,message,new Date().toISOString()).run(); return json({stored:true}); }
+        catch { return json({error:'storage_unavailable'},503); }
+      }
+      return json({error:'not_found'},404);
+    }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

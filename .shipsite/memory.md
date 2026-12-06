@@ -15,7 +15,8 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2026-12-06 · Maker chose build: Render a single reusable contact-message component with data-capability="contact-message" on both /contact/ and a discoverable section of / below the photo work — why: The approved PRD places support on /contact/, and a working form is actually rendered there, but inspection of the deployed DOM finds no [data-capability] anywhere. The platform's fixed Chromium/WebKit real-use probe searches / for contact- (from run_edd5e1aa-b1e-infra-qa)
+- 2026-12-06 · 首版只交付本机读图、单件框选、同图对照及导出；不得把框选冒充家具替换或声称已验证像素锁定。 — why: PRD 竞争对照 T1/T3、工具验收与冻结完成标准明确真实替换待设备和质量实测；差异承诺中的替换及像素锁定是后续验证目标，不是可凭空补出的首版结果。 (from run_edd5e1aa-b1e-infra-qa)
 
 ## Open issues
 - 2026-12-06 · 首页草图手机选文件按钮从468像素开始，且就绪态误将图库照片当访客结果；构建必须把选文件移至首屏上半部、只用用户上传照片作为结果，并移除重复主按钮。 — why: 首屏渲染实测；冻结文案明确不生成替换图，图库照片只能作为正文情境图。 (from run_ed502892-78d)

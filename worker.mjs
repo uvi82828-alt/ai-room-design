@@ -135,7 +135,10 @@ export default {
         let serialized;
         try { serialized = JSON.stringify(props); } catch { return json({error:'invalid_input'},422); }
         if (serialized.length > 8192) return json({error:'invalid_input'},422);
-        if (!env.DB) return json({error:'storage_unavailable'},503);
+        // Anonymous telemetry is best-effort: static preview/test Workers may
+        // not have a database binding. Do not make a visitor action fail just
+        // because aggregate event storage is unavailable.
+        if (!env.DB) return json({accepted:true,stored:false});
         const id = 'evt_' + Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(16).padStart(2,'0')).join('');
         try {
           await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,eventPath,serialized,new Date().toISOString(),typeof data.sid === 'string' ? data.sid.slice(0,128) : null).run();

@@ -143,7 +143,10 @@ export default {
         try {
           await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,eventPath,serialized,new Date().toISOString(),typeof data.sid === 'string' ? data.sid.slice(0,128) : null).run();
           return json({id,stored:true});
-        } catch { return json({error:'storage_unavailable'},503); }
+        } catch {
+          // Analytics is best-effort; a storage outage must not break the visitor action.
+          return json({accepted:true,stored:false});
+        }
       }
       if (path === '/api/_site/contact' && request.method === 'POST') {
         let data;

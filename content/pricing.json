@@ -49,8 +49,7 @@
               "Included with planned editing"
             ],
             "status": "unconfirmed",
-            "recordKey": "original-photo-comparison",
-            "observedAt": "2026-11-30"
+            "recordKey": "original-photo-comparison"
           },
           {
             "cells": [
@@ -59,8 +58,7 @@
               "Planned, one item at a time"
             ],
             "status": "unconfirmed",
-            "recordKey": "concept-replacement",
-            "observedAt": "2026-11-30"
+            "recordKey": "concept-replacement"
           },
           {
             "cells": [
@@ -69,11 +67,9 @@
               "Preservation is a target, not a verified guarantee"
             ],
             "status": "unconfirmed",
-            "recordKey": "unselected-area",
-            "observedAt": "2026-11-30"
+            "recordKey": "unselected-area"
           }
-        ],
-        "lastCheckedAt": "2026-11-30"
+        ]
       }
     },
     {

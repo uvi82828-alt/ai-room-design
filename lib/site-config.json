@@ -906,6 +906,10 @@
     "deferred": []
   },
   "analyticsTags": {
-    "ga4": "G-BL2PRNB1P1"
+    "ga4": "G-BL2PRNB1P1",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "airoomredesign.us"
+    }
   }
 }

@@ -20,8 +20,10 @@ _(none yet)_
 - 2026-12-06 · 首版只交付本机读图、单件框选、同图对照及导出；不得把框选冒充家具替换或声称已验证像素锁定。 — why: PRD 竞争对照 T1/T3、工具验收与冻结完成标准明确真实替换待设备和质量实测；差异承诺中的替换及像素锁定是后续验证目标，不是可凭空补出的首版结果。 (from run_edd5e1aa-b1e-infra-qa)
 
 ## Open issues
+- 2026-12-11 · QA keeps finding: route-1:jtbd-e2e-failed:tool-spec:room-photo-compare:sample:mark-and-compare:acceptance_failed:room-photo-compare:mark-and-compare: click "@primary": #0 stayed disabled for 11s — the control never becam — why: it blocked 3 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 3×] (from run_a2ec6852-af9)
 - 2026-12-06 · 首页草图手机选文件按钮从468像素开始，且就绪态误将图库照片当访客结果；构建必须把选文件移至首屏上半部、只用用户上传照片作为结果，并移除重复主按钮。 — why: 首屏渲染实测；冻结文案明确不生成替换图，图库照片只能作为正文情境图。 (from run_ed502892-78d)
 - 2026-12-05 · 冻结首页明确只提供原照框选、同图对照，不生成替换图；关于页方法段却声称显示家具概念替换。设计和实现不得把框选画成生成结果，须在构建前纠正该句。 — why: copy-freeze 首页 heroText、comparison-examples 与 /about/ method-and-limits 直接冲突，且 PRD 禁止未验证替换。 (from run_71090d00-07a-design)
 
 ## Lessons
+- 2026-12-11 · 设计检查器未识别 design_system.components 中以空格命名的字段；需从准确 schema 读取标准键名并用机器字段提交，不能把失败字段重复改写成自然语言。 — why: 本轮两次检查都返回相同控件规范缺失；添加组件对象仍未过门，不能进入首页绘制。 (from run_45dc4f78-8fe)
 - 2026-12-06 · 共享联系表单在首页与联系页都必须把真正提交按钮标为 data-jtbd-action，不能只标表单容器。 — why: 两条路由已有 contact-message 表面，但验收探针均找不到 Send message 动作而超时；确认必须等服务端接受后才显示。 (from run_c40345f7-0e9-infra-qa)

@@ -5,7 +5,7 @@
   "title": "AI Room Design | Free Room Photo Comparison",
   "description": "AI room design starts with your room photo. Compare one marked furniture item with the original for free on your device; actual replacement is not available yet.",
   "h1": "AI Room Design for One Furniture Change",
-  "heroText": "Use your room photo to mark one piece of furniture and compare that area with the original photo. This free, no-sign-in comparison runs on your device; it does not create a replacement image. For planned replacement access, see [pricing and availability](/pricing/).",
+  "heroText": "Compare one furniture idea against the room you already have before you buy. Mark an item in your photo and inspect the same area beside the original; this free comparison runs on your device and does not generate a replacement image.",
   "ctas": [
     {
       "label": "Compare my room photo",
@@ -24,7 +24,7 @@
     {
       "id": "photo-guide",
       "title": "Start with your photo",
-      "body": "A room photo with the furniture fully visible makes it easier to identify the item you want to change. Frame the surrounding floor and walls as well: those reference points help you judge whether a proposed change would belong in this room rather than an imagined one.",
+      "body": "Choose a clear photo of the room you are furnishing, with the item and nearby floor and walls visible. Mark one furniture item, then compare that area with the original photo. This helps you think through the visual relationship before purchase; it does not confirm measurements or physical fit.",
       "steps": [
         {
           "title": "Choose a useful view",
@@ -43,7 +43,7 @@
     {
       "id": "comparison-examples",
       "title": "Compare what stays put",
-      "body": "The useful before and after question is whether the proposed furniture would work with the room you already have. Today the workspace provides the original-photo comparison needed to examine one marked item; it does not produce an after image.",
+      "body": "Use the side-by-side view to consider whether one marked furniture item looks at home in the room you already have. The tool compares your marked area with the original photo; it does not create an after image or change the surrounding room.",
       "items": [
         {
           "title": "A sofa against a wall",

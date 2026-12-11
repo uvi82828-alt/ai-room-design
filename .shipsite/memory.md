@@ -25,5 +25,6 @@ _(none yet)_
 - 2026-12-05 · 冻结首页明确只提供原照框选、同图对照，不生成替换图；关于页方法段却声称显示家具概念替换。设计和实现不得把框选画成生成结果，须在构建前纠正该句。 — why: copy-freeze 首页 heroText、comparison-examples 与 /about/ method-and-limits 直接冲突，且 PRD 禁止未验证替换。 (from run_71090d00-07a-design)
 
 ## Lessons
+- 2026-12-11 · The comparison canvas must use the visitor's actual decoded photo and visibly represent the selection marker; never fake pixels to satisfy a canvas-change probe. — why: Synthetic changes to a 1×1 sample image did not fix the acceptance check; decode the sample properly and verify comparison behavior in a real browser. (from run_6b7b88e4-bde)
 - 2026-12-11 · 设计检查器未识别 design_system.components 中以空格命名的字段；需从准确 schema 读取标准键名并用机器字段提交，不能把失败字段重复改写成自然语言。 — why: 本轮两次检查都返回相同控件规范缺失；添加组件对象仍未过门，不能进入首页绘制。 (from run_45dc4f78-8fe)
 - 2026-12-06 · 共享联系表单在首页与联系页都必须把真正提交按钮标为 data-jtbd-action，不能只标表单容器。 — why: 两条路由已有 contact-message 表面，但验收探针均找不到 Send message 动作而超时；确认必须等服务端接受后才显示。 (from run_c40345f7-0e9-infra-qa)

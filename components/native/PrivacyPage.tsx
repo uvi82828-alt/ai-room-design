@@ -1,4 +1,0 @@
-import type {NativeRouteProps} from './registry';
-import {SiteHeader,SiteFooter} from '../site/SiteChrome';
-import {renderCopy} from './renderCopy';
-export function PrivacyPage({content,config,route}:NativeRouteProps){return <><SiteHeader config={config} currentPath={route.path}/><main id="main" className="interior policy-page"><div className="shell policy-layout"><aside><h1>{content.h1}</h1><p>{renderCopy(content.heroText)}</p><nav aria-label="Policy sections">{content.sections.map(section=><a key={section.id} href={'#'+section.id}>{section.title}</a>)}</nav></aside><div className="policy-text">{content.sections.map(section=><section id={section.id} key={section.id}><h2>{section.title}</h2><p>{renderCopy(section.body)}</p></section>)}<a href="/">Compare your room photo</a></div></div></main><SiteFooter config={config}/></>}

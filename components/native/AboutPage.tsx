@@ -1,4 +1,0 @@
-import type {NativeRouteProps} from './registry';
-import {SiteHeader,SiteFooter} from '../site/SiteChrome';
-import {renderCopy} from './renderCopy';
-export function AboutPage({content,config,route}:NativeRouteProps){return <><SiteHeader config={config} currentPath={route.path}/><main id="main" className="interior about-page"><div className="shell about-opening"><div><h1>{content.h1}</h1><p>{renderCopy(content.heroText)}</p><a className="primary" href="/">{content.ctas[0]?.label}</a></div><figure><img src="/images/about-method.png" alt="A furnished room with distinct furniture and surrounding walls"/><figcaption>The room you have is the starting point.</figcaption></figure></div>{content.sections.map((section,i)=><section className={i%2?'about-row tone':'about-row'} id={section.id} key={section.id}><div className="shell section-layout"><h2>{section.title}</h2><p>{renderCopy(section.body)}</p></div></section>)}</main><SiteFooter config={config}/></>}

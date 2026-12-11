@@ -61,7 +61,7 @@ body{background:var(--background)}
 .home-stack h1{font-size:clamp(2.25rem,4vw,3.7rem);max-width:19ch}
 .home-updated{margin-bottom:12px}
 .home-stack>.workspace{min-height:0;padding:22px;gap:16px 22px}
-.workspace .upload{min-height:148px;padding:16px}
+.workspace .upload{min-height:280px;padding:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}.workspace .photo-result{grid-column:1/-1}.workspace .photo-result[style*='none']{display:none}.workspace .photo-view{min-height:240px;max-height:460px}.workspace .photo-view canvas{max-width:100%;height:auto!important;max-height:460px;object-fit:contain}.workspace-input{min-width:0}.upload h2{font-size:clamp(1.25rem,2vw,1.8rem)}.workspace:has(.photo-result:not([style*='none'])) .upload{min-height:460px}.workspace:has(.photo-result:not([style*='none'])) .photo-view{min-height:360px}@media(max-width:700px){.workspace .upload{min-height:280px}.workspace:has(.photo-result:not([style*='none'])) .upload{min-height:340px}.workspace:has(.photo-result:not([style*='none'])) .photo-view{min-height:260px}}
 .stage-intro p{max-width:42ch}
 .photo-result{max-width:100%}
 @media(max-width:700px){.home-first{padding:18px 0 28px}.home-stack h1{font-size:clamp(2.1rem,9vw,3rem)}.home-stack>.workspace{padding:14px}.workspace .upload{min-height:120px}.home-stack>.home-lede:first-of-type{margin-top:8px}}

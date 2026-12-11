@@ -14,17 +14,22 @@
     {
       "id": "method-and-limits",
       "title": "How the comparison works",
-      "body": "The tool reads a room photo on your device and lets you mark one area, then compares the marked area with the original photo. It does not generate a furniture replacement. The free comparison runs on your own device; that photo is not uploaded for the free result. Lighting and wall lines in a photograph can make an apparent fit misleading: use the image to consider a choice, not to measure clearance. See [how the photo comparison works](/) before trying your own room."
+      "body": "Start with a clear photo of the room and the furniture you are considering. Choose the photo on the home page, mark one item, then inspect the marked area beside the original image. The comparison uses the photo on your device; the free result does not upload it and does not generate a replacement image. Use it to think through the visual choice, not to measure clearance or verify that furniture will fit."
     },
     {
       "id": "scope",
-      "title": "What it leaves out",
-      "body": "This is a visual comparison of one furniture change, not a full room layout redesign or a guarantee that a particular design style or item will fit. Check actual dimensions and access before buying furniture. For the handling of your original photo, read the [photo privacy policy](/privacy/)."
+      "title": "What to check before buying",
+      "body": "Before deciding, compare the item with the visible floor, walls and nearby furniture in your photo. Then check the seller’s actual dimensions, doorways and access separately: a photograph can hide perspective, scale and obstructions. This is a visual comparison of one furniture change, not a full-room redesign or a guarantee of fit. Read the [photo privacy policy](/privacy/) for how your original photo is handled."
     },
     {
       "id": "operator",
       "title": "Who runs the site",
       "body": "AI Room Design is an independent site run by its owner. To flag an unexpected comparison or ask about the site, [write through the contact form](/contact/)."
+    },
+    {
+      "id": "back-to-tool",
+      "title": "Try it with your room",
+      "body": "Ready to compare an item in your own photo? [Return to the AI Room Design photo tool](/) and choose a room photo to begin."
     }
   ],
   "schema": {

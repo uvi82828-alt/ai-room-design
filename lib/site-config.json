@@ -6,323 +6,276 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "AI Room Design | Free Room Photo Comparison",
-    "description": "AI room design starts with your room photo. Compare one marked furniture item with the original for free on your device; actual replacement is not available yet.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Try the Tool",
-    "role": "tool",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "385d0d986620b29ae66cf6eb1fc18adaeec78f640362fdcb239b52ef5d811181",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:c13dda9c62fa434a529989f4cd539d921d33ef080191cb4827dcccc54f8961d3",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-11"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "AI Room Design Pricing | Free Now, Starter Planned",
-    "description": "AI room design pricing: compare the free local photo workspace with planned Starter monthly and yearly options. Paid replacement and checkout are not available yet.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "120e8272eeee7ab20081e0e0474c455d39454697e6b9e85174b48aa8d2089bcf",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:877d970eac8a7c6ba6b6dbea1d9df23e3f9be82044b745e0af7299e7adf4ddbc",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-11"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "About AI Room Design: How It Works",
-    "description": "Learn how AI Room Design compares one furniture change with your room photo, what the comparison can and cannot show, and how your photo is handled.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ab6355b932b46d2bc4e7e0e916ba824f6b920315d62914b5b22b7580b03881b5",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:36227ade8f1d87322cbd90fe3799e7918f78efe86871447f752a86301205b0a7",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-11"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "AI Room Design | Contact — Room Design Support",
-    "description": "Get support for AI Room Design: ask about room planning, furniture comparisons, privacy or site features through the message form.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "c40f8d20f33dc43599cb8fb0c6795143cae73c3ae21a97d111da50ac5f66245d",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:9a42bf812eea20064d1ec3deb36493e113302f85d606f49860ac10cf32f9aeea",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-11"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "AI Room Design | Privacy Policy",
-    "description": "Practical AI room design privacy guidance: what to keep out of room photos, image risks, and ways to protect personal details.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "1877c06d54c28fbd12ec4e0f957f1b8f951863abc0e4c53c019c1d3a7b6a64c5",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:da7ae48df40794cc64698cfb7f71136e26f78ca26b4bf8f302d40b307661a7e1",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-11"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "AI Room Design | Terms of Use",
-    "description": "Read AI Room Design terms for photo permissions, the limits of furniture comparisons and the current free-use and billing status.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "17764ae1d4b50989df833e43af7a125f94f335361de4252f9facef7439bca9b3",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:1008d4df3b1c8d7cbecd97d4f91eeb8842e8752cacde686580f754a5c365a393",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-11"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "AI Room Design | Free Room Photo Comparison",
+      "description": "AI room design starts with your room photo. Compare one marked furniture item with the original for free on your device; actual replacement is not available yet.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Try the Tool",
+      "role": "tool",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "385d0d986620b29ae66cf6eb1fc18adaeec78f640362fdcb239b52ef5d811181",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:c13dda9c62fa434a529989f4cd539d921d33ef080191cb4827dcccc54f8961d3",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "AI Room Design Pricing | Free Now, Starter Planned",
+      "description": "AI room design pricing: compare the free local photo workspace with planned Starter monthly and yearly options. Paid replacement and checkout are not available yet.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "120e8272eeee7ab20081e0e0474c455d39454697e6b9e85174b48aa8d2089bcf",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:877d970eac8a7c6ba6b6dbea1d9df23e3f9be82044b745e0af7299e7adf4ddbc",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About AI Room Design: How It Works",
+      "description": "Learn how AI Room Design compares one furniture change with your room photo, what the comparison can and cannot show, and how your photo is handled.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ab6355b932b46d2bc4e7e0e916ba824f6b920315d62914b5b22b7580b03881b5",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:36227ade8f1d87322cbd90fe3799e7918f78efe86871447f752a86301205b0a7",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "AI Room Design | Contact — Room Design Support",
+      "description": "Get support for AI Room Design: ask about room planning, furniture comparisons, privacy or site features through the message form.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "c40f8d20f33dc43599cb8fb0c6795143cae73c3ae21a97d111da50ac5f66245d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:9a42bf812eea20064d1ec3deb36493e113302f85d606f49860ac10cf32f9aeea",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "AI Room Design | Privacy Policy",
+      "description": "Practical AI room design privacy guidance: what to keep out of room photos, image risks, and ways to protect personal details.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1877c06d54c28fbd12ec4e0f957f1b8f951863abc0e4c53c019c1d3a7b6a64c5",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:da7ae48df40794cc64698cfb7f71136e26f78ca26b4bf8f302d40b307661a7e1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "AI Room Design | Terms of Use",
+      "description": "Read AI Room Design terms for photo permissions, the limits of furniture comparisons and the current free-use and billing status.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "17764ae1d4b50989df833e43af7a125f94f335361de4252f9facef7439bca9b3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:1008d4df3b1c8d7cbecd97d4f91eeb8842e8752cacde686580f754a5c365a393",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    }
+  ],
   "nav": [
-  {
-    "label": "Try the Tool",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Try the Tool",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#143d37",
-  "surface": "#f5f7f3",
-  "text": "#172522",
-  "accent": "#d79d37",
-  "font": "Arial, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-    "tool",
-    "photo-guidance",
-    "comparison-meaning",
-    "limits",
-    "return-to-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    ""
-  ],
-  "typeScale": 1.22,
-  "headingWeight": 650,
-  "headingCase": "none",
-  "contentMeasure": 76,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#143d37",
     "surface": "#f5f7f3",
     "text": "#172522",
     "accent": "#d79d37",
-    "secondary": "#667b70",
-    "gradient": {
-      "angle": 165,
-      "from": "#2b4937",
-      "to": "#4f5a37"
+    "font": "Arial, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "tool",
+      "photo-guidance",
+      "comparison-meaning",
+      "limits",
+      "return-to-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      ""
+    ],
+    "typeScale": 1.22,
+    "headingWeight": 650,
+    "headingCase": "none",
+    "contentMeasure": 76,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#143d37",
+      "surface": "#f5f7f3",
+      "text": "#172522",
+      "accent": "#d79d37",
+      "secondary": "#667b70",
+      "gradient": {
+        "angle": 165,
+        "from": "#2b4937",
+        "to": "#4f5a37"
+      },
+      "font": "Arial, sans-serif",
+      "headingFont": "Georgia, serif"
     },
-    "font": "Arial, sans-serif",
-    "headingFont": "Georgia, serif"
-  },
-  "variantDefaults": {
-    "hero": "",
-    "tool": "",
-    "components": "Primary button is solid deep teal with white type; hover bri"
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1,
-      "section": 1
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "components": "Primary button is solid deep teal with white type; hover bri"
     },
-    "displayFloorBoost": 1.05,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 0.6,
-      "ease": "ease-out"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "One photo keeps the room in view.",
-    "lede": "Mark one furniture item on your room photo, compare the same original, and save the view."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1,
+        "section": 1
       },
-      {
-        "type": "hero",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "访客原照为主面，暖金选框只标目标，上传预览与操作同框。",
-        "capability": "room-photo-compare"
-      },
-      {
-        "type": "prose",
-        "source": "photo-guide"
-      },
-      {
-        "type": "media",
-        "source": "photo-guide"
-      },
-      {
-        "type": "prose",
-        "source": "comparison-examples"
-      },
-      {
-        "type": "media",
-        "source": "comparison-examples"
-      },
-      {
-        "type": "prose",
-        "source": "layout-limits"
-      },
-      {
-        "type": "prose",
-        "source": "back-to-tool"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 0.6,
+        "ease": "ease-out"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/": {
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "One photo keeps the room in view.",
+      "lede": "Mark one furniture item on your room photo, compare the same original, and save the view."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -330,10 +283,12 @@
           "type": "nav"
         },
         {
-          "type": "hero"
+          "type": "hero",
+          "emphasis": "lead"
         },
         {
           "type": "tool",
+          "variant": "访客原照为主面，暖金选框只标目标，上传预览与操作同框。",
           "capability": "room-photo-compare"
         },
         {
@@ -366,535 +321,597 @@
       ]
     }
   },
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "plans"
-        },
-        {
-          "type": "cards",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "source": "comparison"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "prose",
-          "source": "trust"
-        },
-        {
-          "type": "footer"
-        }
-      ]
+  "routeCompositions": {
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "capability": "room-photo-compare"
+          },
+          {
+            "type": "prose",
+            "source": "photo-guide"
+          },
+          {
+            "type": "media",
+            "source": "photo-guide"
+          },
+          {
+            "type": "prose",
+            "source": "comparison-examples"
+          },
+          {
+            "type": "media",
+            "source": "comparison-examples"
+          },
+          {
+            "type": "prose",
+            "source": "layout-limits"
+          },
+          {
+            "type": "prose",
+            "source": "back-to-tool"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "plans"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "prose",
+            "source": "trust"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "media",
+            "source": "method-and-limits"
+          },
+          {
+            "type": "prose",
+            "source": "method-and-limits"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "prose",
+            "source": "operator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "form",
+            "capability": "contact-message",
+            "children": [
+              {
+                "type": "input",
+                "label": "Email",
+                "name": "email",
+                "required": true,
+                "inputType": "email"
+              },
+              {
+                "type": "textarea",
+                "label": "Message",
+                "name": "message",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "working-support"
+          },
+          {
+            "type": "prose",
+            "source": "support-boundary"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "photo-and-account-data"
+          },
+          {
+            "type": "prose",
+            "source": "your-files"
+          },
+          {
+            "type": "prose",
+            "source": "messages-and-requests"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "use-and-billing"
+          },
+          {
+            "type": "prose",
+            "source": "decisions-and-status"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
     }
   },
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "media",
-          "source": "method-and-limits"
-        },
-        {
-          "type": "prose",
-          "source": "method-and-limits"
-        },
-        {
-          "type": "prose",
-          "source": "scope"
-        },
-        {
-          "type": "prose",
-          "source": "operator"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "form",
-          "capability": "contact-message",
-          "children": [
-            {
-              "type": "input",
-              "label": "Email",
-              "name": "email",
-              "required": true,
-              "inputType": "email"
-            },
-            {
-              "type": "textarea",
-              "label": "Message",
-              "name": "message",
-              "required": true
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "working-support"
-        },
-        {
-          "type": "prose",
-          "source": "support-boundary"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "photo-and-account-data"
-        },
-        {
-          "type": "prose",
-          "source": "your-files"
-        },
-        {
-          "type": "prose",
-          "source": "messages-and-requests"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "use-and-billing"
-        },
-        {
-          "type": "prose",
-          "source": "decisions-and-status"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "room-photo-compare",
-    "title": "Room photo comparison",
-    "jtbd": "Upload a room photo, select one furniture item, and compare a concept replacement with the original while the rest of the room remains visible.",
-    "inputs": [
-      {
-        "id": "photo",
-        "kind": "file",
-        "label": "Room photo",
-        "required": true,
-        "typical": {
-          "kind": "photo",
-          "profile": "a phone room photo in JPEG, PNG or WebP"
-        }
-      },
-      {
-        "id": "furniture",
-        "kind": "select",
-        "label": "Furniture item",
-        "required": true,
-        "options": [
-          {
-            "value": "Sofa",
-            "label": "Sofa"
-          },
-          {
-            "value": "Chair",
-            "label": "Chair"
-          },
-          {
-            "value": "Table",
-            "label": "Table"
-          },
-          {
-            "value": "Cabinet",
-            "label": "Cabinet"
+    {
+      "id": "room-photo-compare",
+      "title": "Room photo comparison",
+      "jtbd": "Upload a room photo, select one furniture item, and compare a concept replacement with the original while the rest of the room remains visible.",
+      "inputs": [
+        {
+          "id": "photo",
+          "kind": "file",
+          "label": "Room photo",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "a phone room photo in JPEG, PNG or WebP"
           }
-        ]
-      }
-    ],
-    "output": {
-      "label": "Original-photo comparison",
-      "description": "Show only the decoded visitor photo, one user-adjustable selection rectangle and original/marked-original comparison slider; save a real PNG of that view after selection, never imply a generated repla"
-    },
-    "acceptance": [
-      {
-        "id": "mark-and-compare",
-        "given": {
-          "furniture": "Sofa"
         },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
+        {
+          "id": "furniture",
+          "kind": "select",
+          "label": "Furniture item",
+          "required": true,
+          "options": [
+            {
+              "value": "Sofa",
+              "label": "Sofa"
+            },
+            {
+              "value": "Chair",
+              "label": "Chair"
+            },
+            {
+              "value": "Table",
+              "label": "Table"
+            },
+            {
+              "value": "Cabinet",
+              "label": "Cabinet"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Original-photo comparison",
+        "description": "Show only the decoded visitor photo, one user-adjustable selection rectangle and original/marked-original comparison slider; save a real PNG of that view after selection, never imply a generated repla"
+      },
+      "acceptance": [
+        {
+          "id": "mark-and-compare",
+          "given": {
+            "furniture": "Sofa"
           },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Original"
-          },
-          {
-            "do": "expect-canvas-change"
-          }
-        ],
-        "files": {
-          "photo": {
-            "name": "room.png",
-            "mimeType": "image/png",
-            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/lXcAAAAASUVORK5CYII="
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Original"
+            },
+            {
+              "do": "expect-canvas-change"
+            }
+          ],
+          "files": {
+            "photo": {
+              "name": "room.png",
+              "mimeType": "image/png",
+              "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/lXcAAAAASUVORK5CYII="
+            }
           }
         }
-      }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Room photos remain on your device in the free workspace."
+    },
+    {
+      "id": "contact-message",
+      "title": "Contact support",
+      "jtbd": "Submit the visitor's email and support message to the site's owner and show confirmation only after the site's message endpoint acknowledges receipt.",
+      "inputs": [
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Message",
+          "required": true,
+          "multiline": true
+        }
+      ],
+      "output": {
+        "label": "Message status",
+        "description": "Show a sent confirmation only on successful server acceptance; otherwise retain the entered text and show a retryable error."
+      },
+      "acceptance": [
+        {
+          "id": "send-message",
+          "given": {
+            "email": "visitor@example.com",
+            "message": "I need help understanding my marked chair comparison."
+          },
+          "expect": [
+            {
+              "kind": "non-empty"
+            }
+          ]
+        }
+      ],
+      "execution": "server",
+      "privacy": "upload-ephemeral",
+      "privacyNote": "Your email and message are sent to this site's support endpoint; room photos are not attached."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Upload a room photo, select one furniture item, and compare a concept replacement with the original while the rest of the room remains visible."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Room photos remain on your device in the free workspace."
+    "requiresAuth": true,
+    "requiresBilling": true
   },
-  {
-    "id": "contact-message",
-    "title": "Contact support",
-    "jtbd": "Submit the visitor's email and support message to the site's owner and show confirmation only after the site's message endpoint acknowledges receipt.",
-    "inputs": [
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Email",
-        "required": true
-      },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "Message",
-        "required": true,
-        "multiline": true
-      }
-    ],
-    "output": {
-      "label": "Message status",
-      "description": "Show a sent confirmation only on successful server acceptance; otherwise retain the entered text and show a retryable error."
-    },
-    "acceptance": [
-      {
-        "id": "send-message",
-        "given": {
-          "email": "visitor@example.com",
-          "message": "I need help understanding my marked chair comparison."
-        },
-        "expect": [
-          {
-            "kind": "non-empty"
-          }
-        ]
-      }
-    ],
-    "execution": "server",
-    "privacy": "upload-ephemeral",
-    "privacyNote": "Your email and message are sent to this site's support endpoint; room photos are not attached."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Upload a room photo, select one furniture item, and compare a concept replacement with the original while the rest of the room remains visible."],"requiresAuth":true,"requiresBilling":true},
   "publicSalesAllowed": true,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": null,
   "assetPlan": [
-  {
-    "path": "/images/room-guide.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/33537442/pexels-photo-33537442.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/cozy-brick-walled-living-room-with-large-window-33537442/",
-    "license": "pexels-license",
-    "attribution": "Nadin Sh via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "photo-guide",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/room-comparison.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/4119832/pexels-photo-4119832.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/interior-design-of-a-simple-house-4119832/",
-    "license": "pexels-license",
-    "attribution": "Curtis Adams via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "comparison-examples",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/room-limits.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/19899042/pexels-photo-19899042.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/carpet-sofa-and-mirror-behind-doorway-19899042/",
-    "license": "pexels-license",
-    "attribution": "Lisa Anna via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "layout-limits",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/room-wide.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "gallery media",
-    "source": "https://images.pexels.com/photos/39856316/pexels-photo-39856316.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/modern-open-floor-plan-living-and-kitchen-area-39856316/",
-    "license": "pexels-license",
-    "attribution": "Frank Schrader via Pexels",
-    "kind": "decorative",
-    "role": "gallery-media",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/about-method.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/27920746/pexels-photo-27920746.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-chair-in-a-room-with-a-door-27920746/",
-    "license": "pexels-license",
-    "attribution": "Christian V via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/about/",
-    "sectionId": "method-and-limits",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/pricing-room.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/36764831/pexels-photo-36764831.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/person-relaxing-at-home-with-smartphone-on-couch-36764831/",
-    "license": "pexels-license",
-    "attribution": "Vitaly Gariev via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/pricing/",
-    "sectionId": "trust",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/contact-room.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/6263971/pexels-photo-6263971.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/woman-sitting-on-living-room-sofa-6263971/",
-    "license": "pexels-license",
-    "attribution": "cottonbro studio via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/contact/",
-    "sectionId": "support-boundary",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/entities/original-photo-comparison.svg",
-    "subject": "Original-photo comparison",
-    "purpose": "",
-    "alt": "Original-photo comparison",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "original-photo-comparison",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/concept-replacement.svg",
-    "subject": "Concept furniture replacement",
-    "purpose": "",
-    "alt": "Concept furniture replacement",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "concept-replacement",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/unselected-area.svg",
-    "subject": "Unselected parts of photo",
-    "purpose": "",
-    "alt": "Unselected parts of photo",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "unselected-area",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/room-guide.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/33537442/pexels-photo-33537442.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/cozy-brick-walled-living-room-with-large-window-33537442/",
+      "license": "pexels-license",
+      "attribution": "Nadin Sh via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "photo-guide",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/room-comparison.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/4119832/pexels-photo-4119832.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/interior-design-of-a-simple-house-4119832/",
+      "license": "pexels-license",
+      "attribution": "Curtis Adams via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "comparison-examples",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/room-limits.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/19899042/pexels-photo-19899042.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/carpet-sofa-and-mirror-behind-doorway-19899042/",
+      "license": "pexels-license",
+      "attribution": "Lisa Anna via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "layout-limits",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/room-wide.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "gallery media",
+      "source": "https://images.pexels.com/photos/39856316/pexels-photo-39856316.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/modern-open-floor-plan-living-and-kitchen-area-39856316/",
+      "license": "pexels-license",
+      "attribution": "Frank Schrader via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/about-method.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/27920746/pexels-photo-27920746.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-chair-in-a-room-with-a-door-27920746/",
+      "license": "pexels-license",
+      "attribution": "Christian V via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/about/",
+      "sectionId": "method-and-limits",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/pricing-room.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/36764831/pexels-photo-36764831.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-relaxing-at-home-with-smartphone-on-couch-36764831/",
+      "license": "pexels-license",
+      "attribution": "Vitaly Gariev via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/pricing/",
+      "sectionId": "trust",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/contact-room.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/6263971/pexels-photo-6263971.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/woman-sitting-on-living-room-sofa-6263971/",
+      "license": "pexels-license",
+      "attribution": "cottonbro studio via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/contact/",
+      "sectionId": "support-boundary",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/entities/original-photo-comparison.svg",
+      "subject": "Original-photo comparison",
+      "purpose": "",
+      "alt": "Original-photo comparison",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "original-photo-comparison",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/concept-replacement.svg",
+      "subject": "Concept furniture replacement",
+      "purpose": "",
+      "alt": "Concept furniture replacement",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "concept-replacement",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/unselected-area.svg",
+      "subject": "Unselected parts of photo",
+      "purpose": "",
+      "alt": "Unselected parts of photo",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "unselected-area",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#143d37;--surface:#f0eee5;--text:#172522;--accent:#d79d37;--secondary:#667b70;--heading-font:Georgia,serif;--font:Arial,sans-serif}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "room-photo-compare",
-    "contact-message"
-  ],
-  "authE2E": true,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
+    "executableCapabilityIds": [
+      "room-photo-compare",
+      "contact-message"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
   "fontLinks": [],
   "ogImage": "/images/room-comparison.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Try the Tool",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Trust",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      }
-    ]
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Try the Tool",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Trust",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "AI Room Design is an independent site run by its owner and is not affiliated with furniture brands shown or mentioned.",
+  "analyticsTags": {
+    "ga4": "G-BL2PRNB1P1",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "airoomredesign.us"
+    }
   }
-],
-  "footerNote": "AI Room Design is an independent site run by its owner and is not affiliated with furniture brands shown or mentioned."
 }

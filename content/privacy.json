@@ -13,7 +13,7 @@
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "An image may contain identifying details even when its filename does not. Crop to the room area you want to discuss, check the background and reflections, and strip location metadata such as GPS coordinates when practical. Use a copy of the image if you want to preserve the original. Before uploading to any AI service, review that service's current privacy information for whether images are transmitted, how they may be used, how long they may be retained, and how deletion works. Do not assume that processing on a device, if offered, means every related service or feature handles data the same way."
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     },
     {
       "id": "messages-and-requests",

@@ -901,11 +901,11 @@
     }
   ],
   "footerNote": "An independent site, not affiliated with furniture brands. Photo comparisons are visual references, not measurements; replacement images are not available yet.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "plan_not_ready",
     "deferred": []
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-BL2PRNB1P1",
     "clarity": "zrnpa99eb6",

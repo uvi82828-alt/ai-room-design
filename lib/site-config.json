@@ -184,6 +184,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-06"
+    },
+    {
+      "path": "/room-photo-comparison-help/",
+      "contentKey": "room-photo-comparison-help",
+      "role": "guide",
+      "title": "AI Room Design Support | Room Photo Comparison Help",
+      "description": "Learn how to choose a room photo, mark one piece of furniture, and compare it with the original. Get help with unreadable files and learn what stays on your device.",
+      "index": true,
+      "navLabel": "Photo comparison help",
+      "lastModified": "2026-12-12",
+      "canonical": "/room-photo-comparison-help/"
     }
   ],
   "nav": [
@@ -876,6 +887,10 @@
     {
       "title": "Help",
       "links": [
+        {
+          "label": "Photo comparison help",
+          "href": "/room-photo-comparison-help/"
+        },
         {
           "label": "About",
           "href": "/about/"

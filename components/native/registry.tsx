@@ -8,6 +8,7 @@ import { HomePage } from "./HomePage";
 import { AboutPage } from "./AboutPage";
 import { ContactPage } from "./ContactPage";
 import { PricingPage } from "./PricingPage";
+import { RoomPhotoComparisonHelpPage } from "./RoomPhotoComparisonHelpPage";
 import { PrivacyPage } from "./PrivacyPage";
 import { TermsPage } from "./TermsPage";
 
@@ -26,6 +27,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/about/": AboutPage,
   "/contact/": ContactPage,
   "/pricing/": PricingPage,
+  "/room-photo-comparison-help/": RoomPhotoComparisonHelpPage,
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
 };

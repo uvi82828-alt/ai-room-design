@@ -1,0 +1,59 @@
+{
+  "title": "AI Room Design Support | Room Photo Comparison Help",
+  "description": "Learn how to choose a room photo, mark one piece of furniture, and compare it with the original. Get help with unreadable files and learn what stays on your device.",
+  "h1": "How to mark furniture and compare room photos",
+  "heroText": "Start with the furniture you want to inspect. This walkthrough uses a sofa beside a side table so you can see where to place the box and what to look for in the preview.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "choose-a-photo",
+      "title": "1. Choose a usable room photo",
+      "body": "Select a JPEG, PNG, or WebP from your device, or drop it into the photo area. Pick a shot where you can see the outline of the piece you want to mark.",
+      "items": [
+        {
+          "title": "Low-light warning",
+          "body": "The photo opened, but shadows may make its edges hard to see. If you can’t make out the outline, try a brighter shot."
+        },
+        {
+          "title": "File won’t open",
+          "body": "A damaged or unsupported file needs replacing. Choose another photo or export a fresh copy in a supported format."
+        }
+      ]
+    },
+    {
+      "id": "mark-the-furniture",
+      "title": "2. Mark one piece of furniture",
+      "body": "To mark furniture in a room photo, drag from one corner of the existing item to the opposite corner to draw a single box. For the sofa beside a side table, draw the box just past the sofa arm, with the tabletop and legs outside it."
+    },
+    {
+      "id": "compare-with-the-original",
+      "title": "3. Check the mark against the original",
+      "body": "Compare the two views below in your own result. Follow the same visible edges from the original to the marked preview.",
+      "items": [
+        {
+          "title": "Original photo",
+          "body": "Find the outer edge of the sofa arm and the nearest corner of the tabletop. Those are your reference points."
+        },
+        {
+          "title": "Marked preview",
+          "body": "Check the box against those points. If its border crosses the arm, it clips the sofa. If the tabletop corner is inside, the box reaches too far toward the table."
+        }
+      ]
+    },
+    {
+      "id": "preview-limits",
+      "title": "What the preview can and can’t show",
+      "body": "The preview shows the same photo with a selection box, not a generated makeover or a furniture replacement. It can’t show how a product would look in your room or verify its size, fit, or clearance."
+    },
+    {
+      "id": "photo-privacy",
+      "title": "What stays on your device",
+      "body": "Your browser reads and previews the photo on your device without sending it to a server. You don’t need an account."
+    },
+    {
+      "id": "troubleshooting",
+      "title": "Troubleshoot and try it",
+      "body": "If the piece is cut off or hidden behind another object, try a photo from a clearer angle rather than drawing a larger box. If you’re still stuck, [contact us](/contact/) with your browser, device, and the exact error text, if any. Leave out your private room photo.\n\n[Open the room photo comparison tool](/)"
+    }
+  ]
+}

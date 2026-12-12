@@ -124,6 +124,11 @@ export default {
       }
       if (path === '/api/pay/plan' && request.method === 'GET') return json({plan:'free', remaining:0, plans:{starter:{limits:{metered_units_per_month:40,one_item_at_a_time:true,original_pixels_preserved:true,cancel_anytime:true}},'starter-annual':{limits:{metered_units_per_month:40,one_item_at_a_time:true,original_pixels_preserved:true,cancel_anytime:true}}}});
       if (path === '/api/pay/status' && request.method === 'GET') return json({keysBound:false,mode:'test'});
+      if (path === '/api/pay/checkout' && request.method === 'GET') {
+        const acceptsHtml = (request.headers.get('Accept') || '').includes('text/html');
+        const navigation = request.headers.get('Sec-Fetch-Mode') === 'navigate';
+        if (acceptsHtml && navigation) return Response.redirect(new URL('/pricing/?checkout=unavailable#plans', request.url), 302);
+      }
       if (path === '/api/generations' && request.method === 'POST') return json({error:'sign_in_required',detail:'Sign in is required before requesting a replacement.'},401);
       if (path === '/api/_site/events' && request.method === 'POST') {
         let data;

@@ -122,7 +122,7 @@ export default {
         if (!env.GOOGLE_CLIENT_ID || !env.GOOGLE_CLIENT_SECRET) return request.headers.get('Accept')?.includes('text/html') ? Response.redirect(new URL('/contact/', request.url), 302) : json({error:'google_auth_not_configured'},409);
         return json({error:'google_auth_not_configured'},409);
       }
-      if (path === '/api/pay/plan' && request.method === 'GET') return json({plan:'free', remaining:0, plans:[]});
+      if (path === '/api/pay/plan' && request.method === 'GET') return json({plan:'free', remaining:0, plans:{starter:{limits:{metered_units_per_month:40,one_item_at_a_time:true,original_pixels_preserved:true,cancel_anytime:true}},'starter-annual':{limits:{metered_units_per_month:40,one_item_at_a_time:true,original_pixels_preserved:true,cancel_anytime:true}}}});
       if (path === '/api/pay/status' && request.method === 'GET') return json({keysBound:false,mode:'test'});
       if (path === '/api/generations' && request.method === 'POST') return json({error:'sign_in_required',detail:'Sign in is required before requesting a replacement.'},401);
       if (path === '/api/_site/events' && request.method === 'POST') {

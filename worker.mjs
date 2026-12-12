@@ -151,11 +151,17 @@ export default {
       if (path === '/api/_site/contact' && request.method === 'POST') {
         let data;
         try { data = await request.json(); } catch { return json({error:'invalid_input'},422); }
+        const name = typeof data?.name === 'string' ? data.name.trim() : '';
         const email = typeof data?.email === 'string' ? data.email.trim() : '';
         const message = typeof data?.message === 'string' ? data.message.trim() : '';
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 || message.length < 3 || message.length > 10000) return json({error:'invalid_input'},422);
+        if (name.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 || message.length < 3 || message.length > 10000) return json({error:'invalid_input'},422);
         if (!env.DB) return json({error:'storage_unavailable'},503);
-        try { await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,email,message,created_at) VALUES (?,?,?,?)').bind(crypto.randomUUID(),email,message,new Date().toISOString()).run(); return json({stored:true}); }
+        try {
+          const id = 'msg_' + Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(16).padStart(2,'0')).join('');
+          const payload = JSON.stringify({name,email,message});
+          await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,path,payload,created_at) VALUES (?,?,?,?)').bind(id, new URL(request.url).pathname, payload, new Date().toISOString()).run();
+          return json({stored:true,id});
+        }
         catch { return json({error:'storage_unavailable'},503); }
       }
       return json({error:'not_found'},404);

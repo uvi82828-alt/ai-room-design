@@ -909,6 +909,8 @@
   "analyticsTags": {
     "ga4": "G-BL2PRNB1P1",
     "clarity": "zrnpa99eb6",
+    "cloudflare": "1a85e60c409b44f7a142eeac1d8b372f",
+    "gtm": "GTM-PZSKFV3C",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "airoomredesign.us"

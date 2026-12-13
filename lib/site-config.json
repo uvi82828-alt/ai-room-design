@@ -287,7 +287,7 @@
             },
             {
               "type": "tool",
-              "variant": "宽幅原照在上传后展开；唯一醒目的线是家具选区边界",
+              "variant": "The full-width original photo appears after upload; the only prominent line marks the selected furniture area.",
               "capability": "room-photo-compare"
             }
           ]
@@ -488,7 +488,7 @@
               },
               {
                 "type": "tool",
-                "variant": "宽幅原照在上传后展开；唯一醒目的线是家具选区边界",
+                "variant": "The full-width original photo appears after upload; the only prominent line marks the selected furniture area.",
                 "capability": "room-photo-compare"
               }
             ]

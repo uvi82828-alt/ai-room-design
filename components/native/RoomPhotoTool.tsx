@@ -25,8 +25,8 @@ export function RoomPhotoTool({ strings:s }: { strings:UiStrings }) {
      <canvas ref={canvas} role="img" aria-label={s.comparison} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}/>
     </div>
     <div className="photo-file-actions">
-     <label className="secondary choose" htmlFor="room-photo">{name?s.changePhoto:s.choosePhoto}</label>
-     <input ref={picker} id="room-photo" data-tool-input="photo" type="file" accept="image/jpeg,image/png,image/webp" onChange={e=>{const file=e.currentTarget.files?.[0];e.currentTarget.value="";void load(file)}}/>
+     <button type="button" className="secondary choose" onClick={()=>picker.current?.click()}>{name?s.changePhoto:s.choosePhoto}</button>
+     <input ref={picker} id="room-photo" data-tool-input="photo" aria-label={s.choosePhoto} type="file" accept="image/jpeg,image/png,image/webp" onChange={e=>{const file=e.currentTarget.files?.[0];e.currentTarget.value="";void load(file)}}/>
      {name&&<button type="button" className="secondary" onClick={clearPhoto}>Remove photo</button>}
     </div>
    </div>

@@ -123,6 +123,7 @@ export default {
         return json({error:'google_auth_not_configured'},409);
       }
       if (path === '/api/pay/plan' && request.method === 'GET') return json({plan:'free', remaining:0, plans:[]});
+      if (path === '/api/pay/checkout' && request.method === 'GET' && request.headers.get('Sec-Fetch-Mode') === 'navigate' && request.headers.get('Accept')?.includes('text/html')) return Response.redirect(new URL('/pricing/', request.url), 302);
       if (path === '/api/pay/status' && request.method === 'GET') return json({keysBound:false,mode:'test'});
       if (path === '/api/generations' && request.method === 'POST') return json({error:'sign_in_required',detail:'Sign in is required before requesting a replacement.'},401);
       if (path === '/api/_site/events' && request.method === 'POST') {

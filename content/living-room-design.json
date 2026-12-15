@@ -1,96 +1,88 @@
 {
-  "title": "AI Living Room Design: Plan a Photo-Based Furniture Change",
-  "description": "Practical guidance for preparing a living room photo and thinking through a furniture change with AI living room design, including important visual limits.",
-  "h1": "AI Living Room Design: Start With the Room You Have",
-  "heroText": "A useful living room design decision starts with a clear view of the space you actually use. Prepare a photo that shows the furniture, nearby floor and walls, then consider what the image can—and cannot—tell you before changing a piece.",
+  "title": "AI Living Room Design: Start With a Room Photo",
+  "description": "Start ai living room design with a photo of your space, then choose a supported furniture type to focus your visual comparison.",
+  "h1": "Start AI Living Room Design With Your Own Photo",
+  "heroText": "Begin with a photo of the living room you actually use. Choose a clear view that shows the furniture you are considering and enough of its surroundings to keep the decision in context. The current tool lets you select a furniture type and compare a marked area with the original photo; it does not generate a redesigned room or apply style choices.",
   "ctas": [
     {
-      "label": "Open the living room photo tool",
+      "label": "Open the room photo tool",
       "href": "/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "prepare-a-living-room-photo",
-      "title": "Prepare a photo that shows the whole decision",
-      "body": "Choose a view that includes the furniture you are considering and enough of the surrounding room to give it context. Keep nearby walls, floor, windows, doorways and the usual walking route in frame when practical. A tightly cropped picture may show upholstery clearly but hide how the piece relates to the rest of the living room.",
+      "id": "choose-a-living-room-photo",
+      "title": "Choose a photo that answers one room question",
+      "body": "A useful living room photo shows the item you are considering alongside relevant context, such as nearby seating, a wall, a window or part of a walkway. Choose a view that makes the current arrangement easy to see rather than trying to capture every detail of the home.",
       "steps": [
         {
-          "title": "Use an ordinary, well-lit view",
-          "body": "Take the photo from a position where the item and its surroundings are easy to see. Even light helps reveal edges and surfaces; avoid relying on a dark corner or a strong reflection to judge details. Hold the camera steadily and check that the subject is not cut off."
+          "title": "Frame the furniture and its surroundings",
+          "body": "Keep the main item and the nearby area in view. For example, include the wall behind a sofa or the space beside a chair if that relationship matters to your decision. A close crop can hide how the piece sits within the room."
         },
         {
-          "title": "Keep useful context visible",
-          "body": "Include the nearby floor, wall and adjacent furniture if those relationships matter to your choice. A wider view can help you notice a doorway or walkway, while a closer view may make the furniture itself easier to inspect. Pick the view that best supports the question you are asking."
+          "title": "Prefer a clear, steady image",
+          "body": "Even lighting and an unobstructed view make edges and surfaces easier to inspect. If a dark corner, glare or another object hides the area you care about, take or choose a clearer photo."
         },
         {
-          "title": "Check the image before using it",
-          "body": "Look for people, addresses, documents, screens, reflections or other private details you do not want in the image. Crop or choose another photo when appropriate, and use only an image you have permission to use."
+          "title": "Check the photo before selecting it",
+          "body": "Look for private details such as people, mail, screens and reflections. Use an image you have permission to use, and leave out information that is not needed for your furniture question."
         }
       ]
     },
     {
-      "id": "think-through-the-change",
-      "title": "Decide what you want to learn about one change",
-      "body": "Before comparing a room photo, name the specific question: for example, whether a sofa's visual weight suits the wall, whether a chair feels balanced beside a window, or whether a table dominates the seating area. Considering one furniture item at a time makes it easier to focus on the relevant part of the scene.",
+      "id": "choose-a-supported-furniture-type",
+      "title": "Select the furniture type you want to focus on",
+      "body": "After choosing a room photo in the tool, select one furniture type: Sofa, Chair, Table or Cabinet. These are the current options for focusing the marked area. There is no style menu in this workflow, so describe your own design preferences separately if they help you decide what to look at.",
       "items": [
         {
-          "title": "Sofa and wall",
-          "body": "Notice the sofa's relationship to the wall, nearby seating and visible floor. A photo can help you think about color and visual balance, but perspective may distort apparent size and distance."
+          "title": "Sofa or chair",
+          "body": "Focus on the visible outline and its relationship to nearby walls, windows or other seating. The photo provides visual context, not a measurement of the space."
         },
         {
-          "title": "Chair and window",
-          "body": "Look at how the chair sits in relation to the window, light and other furniture. Shadows and the time of day can change how colors appear, so treat the image as one visual reference rather than a final prediction."
-        },
-        {
-          "title": "Table and walkway",
-          "body": "Check whether the visible arrangement leaves the route through the room looking open. A photograph cannot establish clearances or reveal space hidden behind objects; measure the room and check product dimensions separately."
+          "title": "Table or cabinet",
+          "body": "Consider the visible surface, surrounding furniture and any walkway in frame. If part of the item is blocked or cropped, the image may not show enough to assess that area."
         }
       ]
     },
     {
-      "id": "use-the-tool-with-realistic-expectations",
-      "title": "Use the existing tool with realistic expectations",
-      "body": "The AI Room Design tool currently lets you choose a room photo, select one furniture item and inspect a marked area alongside the original photo. It does not generate a replacement furniture image or redesign the living room. Use the comparison to focus your visual question, not as proof that a new piece will fit or look exactly as expected.",
+      "id": "what-the-photo-tool-shows",
+      "title": "Know what the current comparison shows",
+      "body": "The tool displays your photo with one adjustable marked area alongside the original. It does not replace furniture, generate a new design, apply a selected style or confirm that an item will fit. Use the comparison as a way to focus on the existing scene, not as a prediction of a finished room.",
       "items": [
         {
-          "title": "Treat the photo as visual context",
-          "body": "Camera angle, lens perspective, lighting and objects that block the view can all affect what appears in a photo. If the area is obscured, a different photo may give you a clearer view of the current arrangement."
+          "title": "Treat perspective as a limitation",
+          "body": "Camera angle, lens distortion, lighting and objects that block the view can affect how the room appears. A photo cannot establish dimensions or reveal hidden space."
         },
         {
-          "title": "Verify physical fit independently",
-          "body": "Check the seller's dimensions and measure the room, doorway and access route before buying. The tool does not measure your space, certify clearances or verify a product's dimensions."
-        },
-        {
-          "title": "Keep the purpose narrow",
-          "body": "A comparison of one selected furniture item is not a full-room redesign, a professional design assessment or a guarantee of a future result. Make purchase decisions using measurements and product information as well as your photo."
+          "title": "Check fit with measurements",
+          "body": "Measure the room, doorway and access route, and check the product's listed dimensions independently before buying. The photo comparison does not verify clearances or product size."
         }
       ]
     },
     {
-      "id": "try-the-room-photo-tool",
-      "title": "Bring your living room photo",
-      "body": "Ready to inspect one furniture area in your own photo? [Open the AI Room Design tool](/) to start with the living room image you choose."
+      "id": "start-with-your-room-photo",
+      "title": "Start with your living room photo",
+      "body": "When you have a photo and a furniture question in mind, [open the AI Room Design tool](/) to choose the image and one of its supported furniture types."
     }
   ],
   "faq": [
     {
-      "question": "Can AI Room Design show a new sofa in my living room?",
-      "answer": "The current tool shows a selected furniture area alongside the original photo; it does not generate a replacement furniture image."
+      "question": "Which furniture types can I select for a living room photo?",
+      "answer": "The current options are Sofa, Chair, Table and Cabinet. The tool focuses a marked area alongside the original photo; it does not generate replacement furniture."
     },
     {
-      "question": "Can a living room photo confirm that furniture will fit?",
-      "answer": "No. Camera perspective and hidden areas make photos unsuitable for confirming dimensions or clearance. Measure the space and check the seller's product dimensions independently."
+      "question": "Can I choose a living room style in the tool?",
+      "answer": "No style choices are currently offered. The available workflow is to choose a photo and select one supported furniture type for the marked comparison."
     },
     {
-      "question": "What should I include in a living room design photo?",
-      "answer": "Include the furniture you are considering and the nearby room details relevant to your question, such as floor, walls, adjacent pieces or a walkway. Avoid sharing private details that are not needed."
+      "question": "Will the comparison show whether a sofa fits?",
+      "answer": "No. A photo comparison does not measure dimensions or clearance. Measure the room and check the seller's product dimensions independently."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "AI Living Room Design: Start With the Room You Have"
+    "headline": "Start AI Living Room Design With Your Own Photo"
   }
 }

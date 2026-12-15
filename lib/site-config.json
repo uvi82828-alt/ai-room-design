@@ -45,6 +45,20 @@
       "lastModified": "2026-12-06"
     },
     {
+      "path": "/ai-living-room-design/",
+      "contentKey": "living-room-design",
+      "title": "AI Living Room Design: Practical Photo Guide",
+      "description": "Prepare a living room photo and think through a furniture change with practical AI living room design guidance and clear visual limits.",
+      "index": true,
+      "canonical": "/ai-living-room-design/",
+      "navLabel": "Living Room Design Guide",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "AI Room Design Pricing | Free Now, Starter Planned",

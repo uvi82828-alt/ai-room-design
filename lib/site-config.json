@@ -59,6 +59,20 @@
       "lastModified": "2026-12-12"
     },
     {
+      "path": "/ai-bedroom-design/",
+      "contentKey": "bedroom-design",
+      "title": "AI Bedroom Design: Compare One Furniture Focus in Your Photo",
+      "description": "Explore ai bedroom design with a real bedroom photo: focus on one piece of furniture and compare its marked area with the original image. The tool does not generate a redesigned room.",
+      "index": true,
+      "canonical": "/ai-bedroom-design/",
+      "navLabel": "Bedroom Design Guide",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "AI Room Design Pricing | Free Now, Starter Planned",

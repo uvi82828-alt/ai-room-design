@@ -1,0 +1,73 @@
+{
+  "title": "AI Bedroom Design: Compare One Furniture Focus in Your Photo",
+  "description": "Explore ai bedroom design with a real bedroom photo: focus on one piece of furniture and compare its marked area with the original image. The tool does not generate a redesigned room.",
+  "h1": "AI Bedroom Design Starts With Your Bedroom Photo",
+  "heroText": "Use a photo of the bedroom you actually use to focus on one piece of furniture. The current tool shows an adjustable marked area alongside your original photo so you can compare the view. It does not generate an AI room makeover, replace furniture or create a redesigned whole-room image.",
+  "ctas": [
+    {
+      "label": "Open the room photo tool",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Explore AI living room design",
+      "href": "/ai-living-room-design"
+    }
+  ],
+  "sections": [
+    {
+      "id": "choose-a-bedroom-photo",
+      "title": "Choose a clear bedroom photo",
+      "body": "Pick a bedroom photo that shows the one furniture item you want to consider and enough surrounding context to understand its place in the room. A clear view is more useful than trying to include every corner of the bedroom.",
+      "steps": [
+        {
+          "title": "Keep one furniture question in focus",
+          "body": "Frame the item you want to inspect, such as a bed, chair, table or cabinet, with nearby walls and furnishings visible where relevant. The workflow focuses on one item at a time; it is not a whole-room redesign service."
+        },
+        {
+          "title": "Use an unobstructed view",
+          "body": "Choose a steady, well-lit image where the furniture and the area around it are visible. Shadows, glare, clutter or a tight crop can make parts of the photo harder to compare."
+        },
+        {
+          "title": "Review the image before using it",
+          "body": "Use a photo you have permission to use and check for private details such as people, personal papers, screens or reflections. Leave out details that are not needed for your furniture question."
+        }
+      ]
+    },
+    {
+      "id": "compare-marked-area-with-original",
+      "title": "Compare the marked area with the original photo",
+      "body": "The tool lets you focus on one furniture item by showing a marked area alongside the original image. This is a visual comparison of the photo, not a generated replacement, a style rendering or a prediction of how the bedroom would look after a renovation.",
+      "items": [
+        {
+          "title": "Use the comparison as a focused view",
+          "body": "Look at the marked area in relation to the original photo and the visible bedroom context. The comparison does not change the furniture or make design decisions for you."
+        },
+        {
+          "title": "Do not treat a photo as a measurement",
+          "body": "Camera perspective, lighting and objects that block the view can affect what appears in the image. Measure the room and check furniture dimensions independently; the visual comparison cannot confirm fit or clearances."
+        }
+      ]
+    },
+    {
+      "id": "open-bedroom-photo-tool",
+      "title": "Start with your bedroom photo",
+      "body": "When you have a photo and one furniture item in mind, [open the room photo tool](/) to begin. For a related room-specific guide, visit [AI living room design](/ai-living-room-design)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the AI bedroom design tool generate a redesigned bedroom?",
+      "answer": "No. The current tool does not generate a whole-room makeover image or replace furniture. It shows a marked area for one furniture focus alongside the original photo."
+    },
+    {
+      "question": "What can I compare?",
+      "answer": "You can view the marked area for one furniture focus alongside your original bedroom photo. The comparison is visual and does not measure the room or predict a finished design."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "AI Bedroom Design Starts With Your Bedroom Photo"
+  }
+}

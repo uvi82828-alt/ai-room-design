@@ -129,23 +129,41 @@ export default {
       if (path === '/api/_site/events' && request.method === 'POST') {
         let data;
         try { data = await request.json(); } catch { return json({error:'invalid_input'},422); }
-        const name = data?.name, eventPath = data?.path, props = data?.props ?? {};
-        // Payment outcomes can only be recorded by a verified server-side payment callback.
-        if (['purchase','checkout_started','checkout_completed','refund'].includes(name)) return json({error:'server_event_only'},400);
-        if (typeof name !== 'string' || !/^[a-z][a-z0-9_]{0,63}$/.test(name) || typeof eventPath !== 'string' || !eventPath.startsWith('/') || eventPath.length > 2048 || !props || typeof props !== 'object' || Array.isArray(props)) return json({error:'invalid_input'},422);
-        let serialized;
-        try { serialized = JSON.stringify(props); } catch { return json({error:'invalid_input'},422); }
-        if (serialized.length > 8192) return json({error:'invalid_input'},422);
-        // Anonymous telemetry is best-effort: static preview/test Workers may
-        // not have a database binding. Do not make a visitor action fail just
-        // because aggregate event storage is unavailable.
+        const name = data?.name, rawPath = data?.path, props = data?.props ?? {};
+        // Settlement and payment events must only be written by trusted server code.
+        if (['trial_task','purchase','checkout_started','checkout_completed','refund','paid_task'].includes(name)) return json({error:'server_event_only'},400);
+        if (request.headers.get('DNT') === '1' || request.headers.get('Sec-GPC') === '1' || typeof name !== 'string' || !/^[a-z][a-z0-9_]{1,39}$/.test(name) || typeof rawPath !== 'string' || !rawPath.startsWith('/') || !props || typeof props !== 'object' || Array.isArray(props)) return json({error:'invalid_input'},422);
+        // Store only a pathname. Never accept query strings, absolute URLs, or identifiers.
+        let eventPath;
+        try {
+          const parsed = new URL(rawPath, request.url);
+          if (parsed.origin !== new URL(request.url).origin || parsed.search || parsed.hash) return json({error:'invalid_input'},422);
+          eventPath = parsed.pathname;
+        } catch { return json({error:'invalid_input'},422); }
+        const clean = {};
+        const safeKey = /^[a-z][a-z0-9_]{0,31}$/;
+        const short = /^[A-Za-z0-9][A-Za-z0-9._-]{0,39}$/;
+        const sensitive = /(?:url|query|email|user|account|identity|cookie|token|session|attempt|fingerprint|input|filename|sid|referrer)/i;
+        for (const [key, value] of Object.entries(props)) {
+          if (!safeKey.test(key) || sensitive.test(key) || key === 'probe') continue;
+          if (typeof value === 'boolean' || (typeof value === 'number' && Number.isFinite(value) && Math.abs(value) <= 1e9)) clean[key] = value;
+          else if (typeof value === 'string' && value.length <= 40 && short.test(value)) clean[key] = value;
+        }
+        // Attribution is retained only for a declared external entrance and only as short tags.
+        if (props.entrance === true && request.headers.get('Referer')) {
+          for (const key of ['utm_source','utm_medium','utm_campaign']) if (typeof props[key] === 'string' && short.test(props[key])) clean[key] = props[key].toLowerCase();
+          if (typeof props.utm_content === 'string' && /^[a-z0-9][a-z0-9_.-]{0,39}$/.test(props.utm_content)) clean.utm_content = props.utm_content;
+        }
+        if (request.headers.get('x-shipsite-probe') === '1' || props.probe === 1) clean.probe = 1;
+        const serialized = JSON.stringify(clean);
+        if (serialized.length > 4096) return json({error:'invalid_input'},422);
+        // Aggregate mode only: discard all browser-supplied visit/session identifiers.
         if (!env.DB) return json({accepted:true,stored:false});
         const id = 'evt_' + Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(16).padStart(2,'0')).join('');
         try {
-          await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,eventPath,serialized,new Date().toISOString(),typeof data.sid === 'string' ? data.sid.slice(0,128) : null).run();
+          await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,eventPath,serialized,new Date().toISOString(),null).run();
           return json({id,stored:true});
         } catch {
-          // Analytics is best-effort; a storage outage must not break the visitor action.
           return json({accepted:true,stored:false});
         }
       }

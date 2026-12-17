@@ -1,0 +1,53 @@
+{
+  "title": "AI Kitchen Design: Compare One Cabinet in a Kitchen Photo",
+  "description": "A practical guide to using the existing room photo tool to compare one cabinet or table cabinet with its surrounding kitchen scene.",
+  "h1": "Compare One Cabinet With Its Kitchen Surroundings",
+  "heroText": "For ai kitchen design, start with a photo of the kitchen you have and focus on one cabinet or table cabinet. The existing room photo tool lets you mark one area and view it alongside the original, helping you consider the item's visual relationship to nearby counters, appliances, walls, and walkways. This is a visual comparison—not a generated renovation or a measurement.",
+  "ctas": [
+    { "label": "Open the room photo tool", "href": "/", "primary": true }
+  ],
+  "sections": [
+    {
+      "id": "choose-a-kitchen-photo",
+      "title": "Choose a photo with useful kitchen context",
+      "body": "Use a clear view that includes the cabinet or table cabinet and the nearby features you want to consider. A wider view can show its visual relationship to counter edges, appliances, walls, and a walkway; a tight crop may hide that context.",
+      "steps": [
+        { "title": "Keep the item and surrounding space in frame", "body": "Include the cabinet and enough of the adjacent kitchen to recognize where it sits. If a counter edge, neighboring furniture, or visible floor matters to your decision, try to keep it in the photo too." },
+        { "title": "Use a clear, unobstructed view", "body": "Even lighting makes visible edges easier to inspect. Retake or choose another photo if glare, a dark corner, or clutter hides the area you want to compare." },
+        { "title": "Check the image for private details", "body": "Look for people, mail, screens, and reflections before selecting a photo. Use an image you have permission to use and leave out details that are not needed for your furniture question." }
+      ]
+    },
+    {
+      "id": "mark-one-cabinet",
+      "title": "Focus on one cabinet or table cabinet",
+      "body": "In the existing tool, choose your kitchen photo and select Cabinet as the furniture type. Mark one visible area to focus your comparison. The tool does not select or redesign the whole kitchen.",
+      "items": [
+        { "title": "Ask one visual question", "body": "For example, consider how the cabinet's visible outline relates to a nearby counter or whether the surrounding scene remains easy to read. If another object blocks part of the cabinet, the photo cannot show that hidden area." },
+        { "title": "Compare with the original", "body": "The tool shows the marked photo alongside the original image. Use the original as context for the current scene; the marked view is not a replacement cabinet or a preview of a completed renovation." }
+      ]
+    },
+    {
+      "id": "visual-comparison-not-renovation-or-measurement",
+      "title": "Know what a photo comparison can and cannot tell you",
+      "body": "This workflow is for visual comparison of one marked furniture area with the original photo. It does not generate a whole-room renovation effect, redesign the kitchen, or show how a different cabinet would look installed.",
+      "items": [
+        { "title": "Visual context is not whole-room generation", "body": "The surrounding counters, appliances, walls, and floor remain part of your original photo. The tool does not produce a renovated-room image or replace the cabinet with a new design." },
+        { "title": "A photo does not measure dimensions", "body": "Camera angle, lens distortion, and objects that block the view can change how space appears. Measure the relevant space and access route, and check the product's listed dimensions independently. The tool does not measure size, clearance, or physical fit." }
+      ]
+    },
+    {
+      "id": "open-the-room-photo-tool",
+      "title": "Start with your kitchen photo",
+      "body": "When you have a photo and a cabinet question in mind, [open the room photo tool](/) to select the image and mark one furniture area. For a photo-first guide to another room, see [AI living room design](/ai-living-room-design)."
+    }
+  ],
+  "faq": [
+    { "question": "Does this tool generate a renovated kitchen?", "answer": "No. It lets you mark one furniture area in your photo and compare it with the original. It does not generate a whole-room renovation effect or a replacement image." },
+    { "question": "Can the photo comparison measure cabinet dimensions or fit?", "answer": "No. It is a visual comparison, not a measurement. Measure the space and check the product's listed dimensions independently." }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Compare One Cabinet With Its Kitchen Surroundings"
+  }
+}

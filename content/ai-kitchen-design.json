@@ -1,0 +1,84 @@
+{
+  "title": "AI Kitchen Design: Compare a Cabinet in Your Photo",
+  "description": "Explore ai kitchen design with a kitchen photo: mark one cabinet or sideboard and compare it with the original scene and surrounding space.",
+  "h1": "Use a Kitchen Photo to Consider One Cabinet",
+  "heroText": "For ai kitchen design, start with a photo of the kitchen you have and one cabinet or sideboard you want to consider. The existing tool lets you mark one furniture area and view it alongside the original photo, so you can refer to the item's visual relationship with nearby counters, walls, appliances, and walkways. It does not generate a renovated kitchen or measure dimensions.",
+  "ctas": [
+    {
+      "label": "Open the room photo tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "choose-a-kitchen-photo",
+      "title": "Choose a kitchen photo with useful context",
+      "body": "Frame the cabinet or sideboard and the surrounding area that matters to your decision. A wider view may show how the piece relates visually to a countertop, nearby appliances, a wall, or a walkway; a tight crop can hide those relationships.",
+      "steps": [
+        {
+          "title": "Keep the item and its surroundings visible",
+          "body": "Include the cabinet or sideboard and enough of the adjacent kitchen to recognize its place in the scene. If a nearby counter edge or walkway is relevant, try to keep it in frame too."
+        },
+        {
+          "title": "Use a clear view of the item",
+          "body": "Even lighting and an unobstructed view make the visible edges easier to inspect. If clutter, glare, or a dark corner hides the area you care about, choose or take a clearer photo."
+        },
+        {
+          "title": "Review the image before using it",
+          "body": "Check for people, mail, screens, or reflections that reveal private information. Use a photo you have permission to use and leave out details that are not needed for your furniture question."
+        }
+      ]
+    },
+    {
+      "id": "mark-one-cabinet-or-sideboard",
+      "title": "Mark one cabinet or sideboard",
+      "body": "In the existing tool, select a kitchen photo and choose the Cabinet furniture type to focus on one cabinet or sideboard. The tool marks a single area; it does not select or redesign the whole kitchen.",
+      "items": [
+        {
+          "title": "Keep the question specific",
+          "body": "Focus on the visible cabinet area and its relation to nearby kitchen features. If another object blocks part of it, the photo cannot show that hidden area."
+        },
+        {
+          "title": "Use the original as your reference",
+          "body": "View the marked photo alongside the original to keep the existing arrangement in context. This is a comparison of the marked area and original image, not a generated replacement or a preview of a finished renovation."
+        }
+      ]
+    },
+    {
+      "id": "consider-the-surrounding-space",
+      "title": "Consider how the item sits in the kitchen scene",
+      "body": "Look at visible relationships rather than assuming the picture establishes fit. You might notice how the cabinet appears beside a countertop, whether its outline stands apart from appliances, or how much of the nearby floor is visible. Perspective, lighting, and occlusion can change what the photo suggests.",
+      "items": [
+        {
+          "title": "Check adjacent visual details",
+          "body": "Use visible wall lines, counter edges, and neighboring furniture as context for the current scene. The comparison does not move those features or show how a different cabinet would look."
+        },
+        {
+          "title": "Verify size independently",
+          "body": "A photograph is not a measurement. Measure the relevant room and access spaces and check the product's listed dimensions independently; the tool does not measure dimensions, clearance, or physical fit."
+        }
+      ]
+    },
+    {
+      "id": "start-with-your-kitchen-photo",
+      "title": "Start with your kitchen photo",
+      "body": "When you have a photo and a cabinet question in mind, [open the room photo tool](/) to select the image and mark one furniture area. For a similar photo-first approach in another room, see the [AI living room design guide](/ai-living-room-design)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the tool generate an AI kitchen renovation?",
+      "answer": "No. It marks one furniture area in your photo and lets you compare that marked view with the original. It does not generate a renovated kitchen or replacement image."
+    },
+    {
+      "question": "Can it measure a cabinet or kitchen dimensions?",
+      "answer": "No. The comparison is visual and does not measure dimensions or confirm that a cabinet will fit. Check product dimensions and measure the space independently."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Use a Kitchen Photo to Consider One Cabinet"
+  }
+}

@@ -12,6 +12,8 @@ import { shareCard } from "../lib/share-card";
 import { nativeRoutes } from "./native/registry";
 import { PageViewTracker } from "./native/PageViewTracker";
 import { AnalyticsTags } from "./AnalyticsTags";
+import { SiteHeader, SiteFooter } from "./site/SiteChrome";
+import { renderCopy } from "./native/renderCopy";
 
 function isPlaceholderHost(host: string): boolean {
   return /\.example(?:\.com)?$/i.test(host) || host.endsWith(".example");
@@ -267,7 +269,36 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
   // link is stamped here (owner 2026-11-20): the site's own code adds each
   // with the owner's connected accounts (.shipsite/plan/owner-accounts.md),
   // and QA measures the outcome.
-  const NativeInterior = nativeRoutes[normalizeRoutePath(route.path)] ?? nativeRoutes[route.path];
+  const normalizedRoute = normalizeRoutePath(route.path);
+  const BedroomInterior = normalizedRoute === "/ai-bedroom-design" ? function BedroomDesignPage() {
+    return (
+      <>
+        <SiteHeader config={renderConfig} currentPath={route.path} />
+        <main id="main" className="interior bedroom-design-page">
+          <div className="shell">
+            <header className="interior-head">
+              <h1>{content.h1}</h1>
+              <p>{renderCopy(content.heroText)}</p>
+              {content.ctas.map((cta) => <a className={cta.primary ? "primary" : "secondary"} href={cta.href} key={cta.href}>{cta.label}</a>)}
+            </header>
+            {content.sections.map((section) => (
+              <section className="interior-section" id={section.id} key={section.id}>
+                <h2>{section.title}</h2>
+                {section.body ? <p>{renderCopy(section.body)}</p> : null}
+                {section.steps?.map((step) => <article key={step.title}><h3>{step.title}</h3><p>{renderCopy(step.body)}</p></article>)}
+                {section.items?.map((item) => <article key={item.title}><h3>{item.title}</h3><p>{renderCopy(item.body)}</p></article>)}
+              </section>
+            ))}
+            {content.faq?.length ? <section className="interior-section" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2>{content.faq.map((entry) => <details key={entry.question}><summary>{entry.question}</summary><p>{renderCopy(entry.answer)}</p></details>)}</section> : null}
+            <a className="primary" href="/">Open the room photo tool</a>
+            <p><a href="/ai-living-room-design">Explore AI living room design</a></p>
+          </div>
+        </main>
+        <SiteFooter config={renderConfig} />
+      </>
+    );
+  } : undefined;
+  const NativeInterior = nativeRoutes[normalizedRoute] ?? nativeRoutes[route.path] ?? BedroomInterior;
   if (route.coverageMode !== "redirect" && !NativeInterior) {
     throw new Error(`native_route_missing:${route.path}`);
   }

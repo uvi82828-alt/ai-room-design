@@ -1,8 +1,8 @@
 {
-  "title": "AI Living Room Design: Start With a Room Photo",
-  "description": "Start ai living room design with a photo of your space, then choose a supported furniture type to focus your visual comparison.",
-  "h1": "Start AI Living Room Design With Your Own Photo",
-  "heroText": "Begin with a photo of the living room you actually use. Choose a clear view that shows the furniture you are considering and enough of its surroundings to keep the decision in context. The current tool lets you select a furniture type and compare a marked area with the original photo; it does not generate a redesigned room or apply style choices.",
+  "title": "AI Living Room Design: Compare Furniture in a Room Photo",
+  "description": "Use ai living room design to mark one piece of furniture in a living room photo and compare the marked area with the original.",
+  "h1": "Compare One Piece of Furniture in Your Living Room Photo",
+  "heroText": "For ai living room design focused on a real room, use the photo tool for a living room furniture comparison: choose one supported furniture type, mark an area, and compare it with the original photo. You can compare what is visible in the image, but the tool does not replace furniture, generate a redesigned room, or measure whether an item will fit.",
   "ctas": [
     {
       "label": "Open the room photo tool",
@@ -12,58 +12,50 @@
   ],
   "sections": [
     {
-      "id": "choose-a-living-room-photo",
-      "title": "Choose a photo that answers one room question",
-      "body": "A useful living room photo shows the item you are considering alongside relevant context, such as nearby seating, a wall, a window or part of a walkway. Choose a view that makes the current arrangement easy to see rather than trying to capture every detail of the home.",
+      "id": "what-you-can-compare",
+      "title": "What you can compare—and what you cannot",
+      "body": "The tool lets you choose Sofa, Chair, Table or Cabinet, mark one area in your living room photo, and compare that marked view with the original using an adjustable divider. This is a visual comparison of the photo, not a furniture replacement, style redesign or prediction of a finished room."
+    },
+    {
+      "id": "choose-a-clear-living-room-photo",
+      "title": "Choose a clear living room photo",
+      "body": "Pick a well-lit, steady image where the item you want to consider and its nearby context are visible. Include relevant surroundings—such as a wall, window, nearby seating or walkway—rather than cropping so tightly that the item's place in the room is lost.",
       "steps": [
         {
-          "title": "Frame the furniture and its surroundings",
-          "body": "Keep the main item and the nearby area in view. For example, include the wall behind a sofa or the space beside a chair if that relationship matters to your decision. A close crop can hide how the piece sits within the room."
+          "title": "Keep the item unobstructed",
+          "body": "Glare, shadows, clutter or another object can hide edges and surfaces. Choose a view that clearly shows the area you want to inspect."
         },
         {
-          "title": "Prefer a clear, steady image",
-          "body": "Even lighting and an unobstructed view make edges and surfaces easier to inspect. If a dark corner, glare or another object hides the area you care about, take or choose a clearer photo."
-        },
-        {
-          "title": "Check the photo before selecting it",
-          "body": "Look for private details such as people, mail, screens and reflections. Use an image you have permission to use, and leave out information that is not needed for your furniture question."
+          "title": "Check the image before selecting it",
+          "body": "Look for private details such as people, mail, screens and reflections. Use an image you have permission to use, and leave out information not needed for your furniture question."
         }
       ]
     },
     {
-      "id": "choose-a-supported-furniture-type",
-      "title": "Select the furniture type you want to focus on",
-      "body": "After choosing a room photo in the tool, select one furniture type: Sofa, Chair, Table or Cabinet. These are the current options for focusing the marked area. There is no style menu in this workflow, so describe your own design preferences separately if they help you decide what to look at.",
+      "id": "mark-and-compare",
+      "title": "Mark one item and compare it with the original",
+      "body": "Open the photo tool, choose one supported furniture type, then drag on the photo to mark the item or area you want to focus on. The tool shows your photo with that marked area alongside the original; move the divider to compare the two views. It does not alter or replace the furniture.",
       "items": [
         {
-          "title": "Sofa or chair",
-          "body": "Focus on the visible outline and its relationship to nearby walls, windows or other seating. The photo provides visual context, not a measurement of the space."
-        },
-        {
-          "title": "Table or cabinet",
-          "body": "Consider the visible surface, surrounding furniture and any walkway in frame. If part of the item is blocked or cropped, the image may not show enough to assess that area."
+          "title": "Keep the comparison focused",
+          "body": "Mark one piece at a time so the visual comparison stays clear. This workflow is for comparing furniture in a living room photo, not generating a new room image."
         }
       ]
     },
     {
-      "id": "what-the-photo-tool-shows",
-      "title": "Know what the current comparison shows",
-      "body": "The tool displays your photo with one adjustable marked area alongside the original. It does not replace furniture, generate a new design, apply a selected style or confirm that an item will fit. Use the comparison as a way to focus on the existing scene, not as a prediction of a finished room.",
-      "items": [
-        {
-          "title": "Treat perspective as a limitation",
-          "body": "Camera angle, lens distortion, lighting and objects that block the view can affect how the room appears. A photo cannot establish dimensions or reveal hidden space."
-        },
-        {
-          "title": "Check fit with measurements",
-          "body": "Measure the room, doorway and access route, and check the product's listed dimensions independently before buying. The photo comparison does not verify clearances or product size."
-        }
-      ]
+      "id": "sofa-comparison-example",
+      "title": "Example: compare a sofa in context",
+      "body": "For a sofa, choose a photo that shows its outline and nearby surroundings, such as the wall behind it or the space beside a chair. Select Sofa and mark the area to focus on, then move the divider to compare that view with the unmarked original. The image can help you inspect what is visible, but it cannot show how a different sofa would look."
     },
     {
-      "id": "start-with-your-room-photo",
-      "title": "Start with your living room photo",
-      "body": "When you have a photo and a furniture question in mind, [open the AI Room Design tool](/) to choose the image and one of its supported furniture types."
+      "id": "comparison-limitations",
+      "title": "Know the limits: no measurements or whole-room generation",
+      "body": "A photo comparison does not measure room dimensions, doorway access or clearances, and it cannot confirm that furniture will fit. Perspective, lens distortion, lighting and blocked views can affect what the image shows. The tool marks furniture in your existing photo; it does not generate or redesign an entire room, replace an item, or apply a style. Measure the room and check the product's listed dimensions independently."
+    },
+    {
+      "id": "start-your-furniture-comparison",
+      "title": "Start your living room furniture comparison",
+      "body": "Have a clear photo and one item in mind? [Open the AI Room Design tool](/) to choose your image, select Sofa, Chair, Table or Cabinet, and mark an area to compare with the original."
     }
   ],
   "faq": [

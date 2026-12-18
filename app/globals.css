@@ -57,7 +57,7 @@ body{background:var(--background)}
 @media(max-width:700px){.home-first{padding:18px 0 28px}.home-stack h1{font-size:clamp(2.1rem,9vw,3rem)}.home-stack>.home-lede:first-of-type{margin-top:8px}}
 
 /* Room photo instrument: the upload uses the home shell without an inset. */
-.workspace{display:grid;gap:16px;min-width:0}
+.workspace{display:grid;gap:16px;min-width:0}.workspace>.room-redesign-status{order:5}
 .upload{position:relative;display:grid;justify-items:center;align-content:center;gap:12px;min-height:clamp(180px,22vw,280px);background:#f0eee7;border:2px dashed #87978c;border-radius:10px}
 .upload.drag-over{border-color:var(--accent);background:var(--surface-alt)}
 .upload:has(.photo-view:not([hidden])){min-height:0;overflow:hidden;border-style:solid}

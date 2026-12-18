@@ -16,43 +16,34 @@
   ],
   "sections": [
     {
-      "id": "choose-a-bedroom-photo",
-      "title": "Choose a clear bedroom photo",
-      "body": "Pick a bedroom photo that shows the one furniture item you want to consider and enough surrounding context to understand its place in the room. A clear view is more useful than trying to include every corner of the bedroom.",
-      "steps": [
-        {
-          "title": "Keep one furniture question in focus",
-          "body": "Frame the item you want to inspect, such as a bed, chair, table or cabinet, with nearby walls and furnishings visible where relevant. The workflow focuses on one item at a time; it is not a whole-room redesign service."
-        },
-        {
-          "title": "Use an unobstructed view",
-          "body": "Choose a steady, well-lit image where the furniture and the area around it are visible. Shadows, glare, clutter or a tight crop can make parts of the photo harder to compare."
-        },
-        {
-          "title": "Review the image before using it",
-          "body": "Use a photo you have permission to use and check for private details such as people, personal papers, screens or reflections. Leave out details that are not needed for your furniture question."
-        }
-      ]
+      "id": "start-with-one-bedroom-photo",
+      "title": "Start with one bedroom photo",
+      "body": "For an ai bedroom design comparison, begin with a clear photo of the bedroom you actually use. Choose a view that shows the single furniture item you want to consider and enough surrounding context to recognize its place in the room. This photo-based tool helps you inspect the existing image; it does not create a redesigned bedroom."
     },
     {
-      "id": "compare-marked-area-with-original",
-      "title": "Compare the marked area with the original photo",
-      "body": "The tool lets you focus on one furniture item by showing a marked area alongside the original image. This is a visual comparison of the photo, not a generated replacement, a style rendering or a prediction of how the bedroom would look after a renovation.",
-      "items": [
-        {
-          "title": "Use the comparison as a focused view",
-          "body": "Look at the marked area in relation to the original photo and the visible bedroom context. The comparison does not change the furniture or make design decisions for you."
-        },
-        {
-          "title": "Do not treat a photo as a measurement",
-          "body": "Camera perspective, lighting and objects that block the view can affect what appears in the image. Measure the room and check furniture dimensions independently; the visual comparison cannot confirm fit or clearances."
-        }
-      ]
+      "id": "choose-one-piece-of-furniture",
+      "title": "Choose one piece of furniture to compare",
+      "body": "Keep the question focused on one item, such as a bed, chair, table or cabinet. The workflow supports marking one furniture area at a time, not selecting or redesigning the whole room. A bedroom furniture photo comparison is a visual way to focus on that marked area in relation to the original photo."
     },
     {
-      "id": "open-bedroom-photo-tool",
-      "title": "Start with your bedroom photo",
-      "body": "When you have a photo and one furniture item in mind, [open the room photo tool](/) to begin. For a related room-specific guide, visit [AI living room design](/ai-living-room-design)."
+      "id": "mark-and-view-photo-area",
+      "title": "Mark and view the photo area",
+      "body": "In the photo tool, mark the area around the one furniture item you want to inspect. You can adjust the marked area and view it on the photo. The marking identifies a region of your existing image; it does not alter the furniture, generate a replacement, or produce a whole-room redesign."
+    },
+    {
+      "id": "compare-side-by-side-with-original",
+      "title": "Compare side by side with the original",
+      "body": "View the marked area alongside the original bedroom photo and move the comparison control to inspect the two views. This is a visual comparison of one marked furniture area with its original photo context, not a generated after-image or a prediction of how a new design would look."
+    },
+    {
+      "id": "limits-of-visual-references",
+      "title": "Limits of visual references",
+      "body": "A photo comparison cannot confirm furniture dimensions, room measurements, physical fit or clearances. Perspective, lighting, shadows and objects that block the view can affect what you see. Check measurements independently. The tool marks one furniture area and compares it with the original photo; it does not generate a whole-room redesign, replace furniture or create a makeover image."
+    },
+    {
+      "id": "go-to-homepage-photo-tool",
+      "title": "Go to the homepage photo tool",
+      "body": "Have a bedroom photo and one furniture item in mind? [Open the homepage photo tool](/) to mark the area and compare it visually with your original image. For a related guide, visit [AI living room design](/ai-living-room-design)."
     }
   ],
   "faq": [

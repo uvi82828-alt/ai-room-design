@@ -22,10 +22,10 @@ export function RoomPhotoTool({ strings:s }: { strings:UiStrings }) {
  useEffect(()=>{let active=true;void (async()=>{const gpu=(navigator as Navigator & {gpu?:{requestAdapter:()=>Promise<unknown>}}).gpu;if(!gpu){if(active)setGpuStatus("Whole-room AI redesign is not supported in this browser: WebGPU is unavailable. Use the single-furniture comparison below.");return}try{const adapter=await gpu.requestAdapter();if(active)setGpuStatus(adapter?"WebGPU is available, but no license-verified local room-redesign model is configured. Generation is unavailable; use the single-furniture comparison below.":"WebGPU is unavailable on this device. Use the single-furniture comparison below.")}catch{if(active)setGpuStatus("WebGPU could not be initialized. Whole-room generation is unavailable; use the single-furniture comparison below.")}})();return()=>{active=false}},[]);
  return (
   <div id="tool" className="workspace" data-capability="room-photo-compare" data-operation="tool-spec" data-state={state} data-task-reason={state==="error"?error:undefined}>
-   <section className="room-redesign-status" aria-live="polite" aria-label="Whole-room redesign availability" role="status">
-    <strong>Whole-room redesign unavailable</strong>
+   <section className="room-redesign-status" aria-live="polite" aria-label="Photo comparison capabilities" role="status">
+    <strong>Single-furniture photo comparison works without WebGPU</strong>
     <p>{gpuStatus}</p>
-    <p>Photos stay in this browser. The single-furniture comparison below remains available as a fallback.</p>
+    <p>Upload a room photo below to mark and compare one furniture item. This browser-based tool does not generate a replacement image or whole-room redesign.</p>
    </section>
    <div className={`upload${dragOver ? " drag-over" : ""}`} onDragOver={e=>{e.preventDefault();setDragOver(true)}} onDragLeave={()=>setDragOver(false)} onDrop={e=>{e.preventDefault();setDragOver(false);void load(e.dataTransfer.files[0])}}>
     <div className="photo-view" hidden={!name}>

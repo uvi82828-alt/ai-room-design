@@ -2,10 +2,10 @@
   "path": "/",
   "index": true,
   "primary_keyword": "ai room design",
-  "title": "AI Room Design | Free Room Photo Comparison",
-  "description": "AI room design starts with your room photo. Compare one marked furniture item with the original for free on your device; actual replacement is not available yet.",
-  "h1": "AI Room Design for One Furniture Change",
-  "heroText": "Compare one furniture idea against the room you already have before you buy. Mark an item in your photo and inspect the same area beside the original; this free comparison runs on your device and does not generate a replacement image.",
+  "title": "AI Room Design | Whole-Room Redesign Setup",
+  "description": "Set up a whole-room redesign with a room photo, room type, and design style. Generation is unavailable until an approved engine is verified; single-furniture comparison is a local fallback.",
+  "h1": "AI Room Design for Your Whole Room",
+  "heroText": "Start with a photo of your whole room, then choose its room type and a design style. Generation is unavailable until an approved engine is verified and configured. The working single-furniture comparison is a clearly labeled fallback; it marks the original photo and does not create a redesign.",
   "ctas": [
     {
       "label": "Compare my room photo",
@@ -23,13 +23,13 @@
   "sections": [
     {
       "id": "furniture-and-walkway-photo",
-      "title": "Capture the furniture and nearby walkway",
-      "body": "Frame the furniture you are considering and the nearby walkway in the same room photo. Seeing both helps you notice the visual relationship between the piece and the route through the room. This comparison is visual only: it does not measure clearance or confirm that furniture will fit."
+      "title": "Start with a whole-room photo",
+      "body": "Upload a photo that shows the room you want to redesign, then choose its room type and a design style in the workspace. Whole-room generation is unavailable until an approved engine is verified and configured. The local single-furniture comparison is a fallback only; it does not measure clearance or confirm that furniture will fit."
     },
     {
       "id": "photo-guide",
-      "title": "Start with your photo",
-      "body": "Choose a clear photo of the room you are furnishing, with the item and nearby floor and walls visible. Mark one furniture item, then compare that area with the original photo. This helps you think through the visual relationship before purchase; it does not confirm measurements or physical fit.",
+      "title": "Set up a whole-room redesign",
+      "body": "Choose a clear photo of the whole room, then select its room type and a design style. No approved generation engine is verified, so this setup does not produce a redesigned image. Use the explicitly labeled single-furniture comparison as a fallback; it does not confirm measurements or physical fit.",
       "steps": [
         {
           "title": "Choose a useful view",
@@ -40,8 +40,8 @@
           "body": "Dark corners, objects in front of the furniture, and cropped legs leave less visible evidence of the original arrangement. If the photo is hard to read, take another with more even lighting before comparing a different piece. A clearer photograph helps you assess the existing room, but it cannot supply dimensions."
         },
         {
-          "title": "Mark a single item",
-          "body": "Choose the furniture you are considering changing rather than the whole scene. The free workspace shows your marked area alongside the original; it does not require a new design style or a written brief. Need to know what happens to your image? Read [how room photos are handled](/privacy/)."
+          "title": "Optional fallback: mark one item",
+          "body": "If you want to use the available fallback, choose one furniture item to mark and compare against the original photo. This does not redesign the whole room or generate a replacement. Need to know what happens to your image? Read [how room photos are handled](/privacy/)."
         }
       ]
     },
@@ -103,6 +103,6 @@
     "@type": "SoftwareApplication",
     "name": "AI Room Design",
     "applicationCategory": "DesignApplication",
-    "description": "Free local comparison of one marked furniture item against its original room photo; no replacement image is generated."
+    "description": "Whole-room redesign setup with room photo, room type, and style selection; generation is unavailable until an approved engine is verified. A local single-furniture comparison is provided as a fallback, and no replacement image is generated."
   }
 }

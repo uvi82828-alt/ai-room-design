@@ -47,6 +47,10 @@ export function RoomPhotoTool({ strings:s }: { strings:UiStrings }) {
    </div>
    <div className="stage">
     <button type="button" className="primary" data-jtbd-action disabled={!name||state==="working"} onClick={compare}>Compare one furniture item (fallback)</button>
+    <div className="photo-file-actions">
+     <button type="button" className="secondary" disabled={!name} onClick={()=>setGenerationMessage("Regeneration unavailable: no approved engine is configured, so no request was sent and no image was created.")}>Regenerate</button>
+     <button type="button" className="secondary" disabled={!name||!marked} onClick={save}>Download available image</button>
+    </div>
     {error&&<p role="alert" className="tool-error">{error}</p>}
     {state==="working"&&<div role="status">{name?s.comparing:"Opening photo…"}<progress max="100" value="50"/></div>}
    </div>
@@ -57,9 +61,10 @@ export function RoomPhotoTool({ strings:s }: { strings:UiStrings }) {
    </div>
    <div ref={result} className="photo-result" data-tool-output hidden={state!=="success"}>
     {state==="success"&&<>
-     <label htmlFor="compare">Marked / Original: <output>{split}%</output></label>
+     <label htmlFor="compare">Fallback Before / After (original photo / marked original; no redesign generated): <output>{split}%</output></label>
      <input id="compare" className="range" type="range" min="0" max="100" value={split} onChange={e=>setSplit(Number(e.target.value))}/>
-     <button type="button" className="secondary" onClick={save}>{saved?s.saved:s.save}</button>
+     <p>Before: original uploaded photo. After: the same photo with the selected furniture area marked.</p>
+     <button type="button" className="secondary" onClick={save}>{saved?s.saved:s.save} available comparison image</button>
     </>}
    </div>
   </div>

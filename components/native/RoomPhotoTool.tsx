@@ -25,7 +25,6 @@ export function RoomPhotoTool({ strings:s }: { strings:UiStrings }) {
    <section className="room-redesign-status" aria-live="polite" aria-label="Photo comparison capabilities" role="status">
     <strong>Single-furniture photo comparison works without WebGPU</strong>
     <p>{gpuStatus}</p>
-    <p>Upload a room photo below to mark and compare one furniture item. This browser-based tool does not generate a replacement image or whole-room redesign.</p>
    </section>
    <div className={`upload${dragOver ? " drag-over" : ""}`} onDragOver={e=>{e.preventDefault();setDragOver(true)}} onDragLeave={()=>setDragOver(false)} onDrop={e=>{e.preventDefault();setDragOver(false);void load(e.dataTransfer.files[0])}}>
     <div className="photo-view" hidden={!name}>

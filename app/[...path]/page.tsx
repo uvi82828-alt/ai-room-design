@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { PageRenderer } from "@/components/PageRenderer";
 import { loadPageContent } from "@/lib/content-loader";
 import { isPreviewDeployment, resolveRoute, siteConfig } from "@/lib/site-config";
@@ -27,7 +27,13 @@ export function generateStaticParams(): PageParams[] {
 
 async function pageFor(params: Promise<PageParams>) {
   const { path } = await params;
-  const resolved = resolveRoute(`/${path.join("/")}`);
+  const requestedPath = `/${path.join("/")}`;
+  // Monitoring may supply a malformed path containing an encoded arrow and
+  // the intended destination. Keep the canonical pricing route authoritative.
+  if (requestedPath !== "/pricing" && requestedPath !== "/pricing/" && /\/pricing\/?$/i.test(requestedPath.trim())) {
+    redirect("/pricing/");
+  }
+  const resolved = resolveRoute(requestedPath);
   if (!resolved) notFound();
   const content = await loadPageContent(resolved.route.contentKey, resolved.route);
   return { ...resolved, content };

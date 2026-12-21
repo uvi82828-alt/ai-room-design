@@ -3,9 +3,9 @@
   "index": true,
   "primary_keyword": "ai room design",
   "title": "AI Room Design | Free Room Photo Comparison",
-  "description": "AI room design starts with your room photo. Compare one marked furniture item with the original for free on your device; actual replacement is not available yet.",
+  "description": "AI Room Design helps you explore a room photo with practical visual guidance, room types, design styles, and a clear Before / After workflow before you make a furniture or layout decision.",
   "h1": "AI Room Design for One Furniture Change",
-  "heroText": "Compare one furniture idea against the room you already have before you buy. Mark an item in your photo and inspect the same area beside the original; this free comparison runs on your device and does not generate a replacement image.",
+  "heroText": "Use AI Room Design to turn a real room photo into a more useful planning conversation. Upload a clear image, choose the room type and design style that match your space, then review a Before / After comparison while keeping the original photo as your reference.",
   "ctas": [
     {
       "label": "Compare my room photo",
@@ -22,79 +22,104 @@
   ],
   "sections": [
     {
-      "id": "furniture-and-walkway-photo",
-      "title": "Capture the furniture and nearby walkway",
-      "body": "Frame the furniture you are considering and the nearby walkway in the same room photo. Seeing both helps you notice the visual relationship between the piece and the route through the room. This comparison is visual only: it does not measure clearance or confirm that furniture will fit."
-    },
-    {
-      "id": "photo-guide",
-      "title": "Start with your photo",
-      "body": "Choose a clear photo of the room you are furnishing, with the item and nearby floor and walls visible. Mark one furniture item, then compare that area with the original photo. This helps you think through the visual relationship before purchase; it does not confirm measurements or physical fit.",
+      "id": "room-photo-planning",
+      "title": "Start with a real photo for AI Room Design",
+      "body": "AI Room Design works best when the photo shows the room as you actually use it. Include the main furniture, nearby walls, floor edges, doors, windows, and enough surrounding space to understand the composition. A clear image gives the comparison more context and helps you decide whether a visual direction feels appropriate before you shop, rearrange, or discuss a renovation idea.",
       "steps": [
         {
-          "title": "Choose a useful view",
-          "body": "Photograph the room from a position that shows the item and the space around it. A sofa photographed straight on tells you about color against the wall; a wider view also shows the walkway and nearby furniture placement. Keep the doors and windows in frame if you want to refer back to their positions."
+          "title": "Choose a useful viewpoint",
+          "body": "Take the photo from a stable position with even light. A wider view is usually more helpful than a close crop because it keeps the room relationships visible."
         },
         {
-          "title": "Check what the camera hides",
-          "body": "Dark corners, objects in front of the furniture, and cropped legs leave less visible evidence of the original arrangement. If the photo is hard to read, take another with more even lighting before comparing a different piece. A clearer photograph helps you assess the existing room, but it cannot supply dimensions."
+          "title": "Keep the important details visible",
+          "body": "Avoid covering the main furniture with bags, people, or heavy shadows. The original room remains your reference, so visible details are more useful than a dramatic but unclear image."
         },
         {
-          "title": "Mark a single item",
-          "body": "Choose the furniture you are considering changing rather than the whole scene. The free workspace shows your marked area alongside the original; it does not require a new design style or a written brief. Need to know what happens to your image? Read [how room photos are handled](/privacy/)."
+          "title": "Use the result as a planning aid",
+          "body": "AI Room Design can help you compare visual possibilities, but it does not replace measurements, product specifications, contractor advice, or an in-person inspection."
         }
       ]
     },
     {
-      "id": "comparison-examples",
-      "title": "Compare what stays put",
-      "body": "Use the side-by-side view to consider whether one marked furniture item looks at home in the room you already have. The tool compares your marked area with the original photo; it does not create an after image or change the surrounding room.",
-      "items": [
+      "id": "room-and-style-selection",
+      "title": "Use AI Room Design to choose a room and style",
+      "body": "AI Room Design supports different room contexts so the result can be discussed with more precision. Select Living Room, Bedroom, Kitchen, Dining Room, Bathroom, Home Office, Kids' Room, Nursery, Entryway, or Studio Apartment. Then choose a design style such as Warm Minimal, Japandi, Scandinavian, Industrial, Luxury, or Modern Farmhouse to describe the visual direction you want to explore.",
+      "steps": [
         {
-          "title": "A sofa against a wall",
-          "body": "Look at the wall lines behind the sofa and the gap between its edge and the nearest doorway. These details help you describe what a future concept replacement should preserve. A different color may look attractive while an altered doorway would make the comparison misleading."
+          "title": "Match the room type",
+          "body": "The room selection gives the workflow useful context: a kitchen has fixed work surfaces and appliances, while a bedroom has different circulation, storage, and comfort priorities."
         },
         {
-          "title": "A chair beside a window",
-          "body": "Notice where daylight falls in the original and how the chair overlaps the window frame. The photo can help you compare visual balance, but a photograph alone cannot tell you whether a chair will physically fit in that spot."
+          "title": "Use one style at a time",
+          "body": "A single design style makes a comparison easier to understand. You can generate another version later with a different style instead of mixing several directions into one request."
         },
         {
-          "title": "A table near a walkway",
-          "body": "The visible floor around the table helps you spot the space you would want to retain. If another object hides its legs, the image gives less information about furniture placement. Compare the clear parts of the scene instead of treating hidden space as confirmed."
-        },
-        {
-          "title": "Style variations later",
-          "body": "Different upholstery, wood tones, or silhouettes could change the character of the same corner without changing your room layout. Those style variations are a future concept task, not outputs this free comparison produces. No illustrated example should be mistaken for a result generated from your photo."
+          "title": "Keep your expectations realistic",
+          "body": "AI Room Design is a visual exploration tool. Use the original photo, product dimensions, and your own measurements together when making a real purchase or layout decision."
         }
       ]
     },
     {
-      "id": "layout-limits",
-      "title": "Know the visual limits",
-      "body": "This is a visual decision aid, not a measurement of fit. The intended replacement keeps the unselected room recognizable, but actual furniture replacement and its fidelity have not been verified or opened here.",
+      "id": "before-after-room-comparison",
+      "title": "Read the AI Room Design Before / After comparison",
+      "body": "The AI Room Design Before / After view is designed for quick visual comparison. The Before side keeps your uploaded room photo visible, while the After side presents the generated direction. Drag the divider to inspect furniture edges, wall relationships, lighting changes, and the way the selected style affects the overall atmosphere.",
       "items": [
         {
-          "title": "Original details matter",
-          "body": "Wall lines and the floor boundary are checkpoints when judging a future edit. If they move in an example, do not use that example to decide what to buy. The existing photo remains the reference for the space."
+          "title": "Look at structure first",
+          "body": "Check whether doors, windows, walls, and walkways still make sense before judging color or decoration. A visually attractive result is not a measured floor plan."
         },
         {
-          "title": "No measured scale",
-          "body": "Camera angle and lens distortion can make a piece appear larger or smaller than it is. Check the seller's dimensions and measure the room before ordering. This site does not provide construction or installation advice."
+          "title": "Compare the main furniture",
+          "body": "Focus on the item or area that matters most to your decision. Notice scale, silhouette, material, and how the piece relates to nearby objects."
         },
         {
-          "title": "No guaranteed replacement",
-          "body": "A watermark-free preview today means an unobstructed view of your original image, not a generated furniture image. See [the current plans](/pricing/) for the distinction between available and planned work."
+          "title": "Save useful directions",
+          "body": "Download a promising result as a reference for a mood board or conversation. Confirm the final product dimensions and materials separately before ordering."
+        }
+      ]
+    },
+    {
+      "id": "design-use-cases",
+      "title": "Use AI Room Design for early design decisions",
+      "body": "AI Room Design can support several early-stage conversations: comparing a warmer or cooler palette, exploring a more minimal arrangement, discussing a furniture replacement, or preparing a starting point for a designer consultation. The value is in making an idea visible enough to discuss, not in presenting a generated image as a guaranteed construction result.",
+      "items": [
+        {
+          "title": "Furniture replacement",
+          "body": "Explore how a different sofa, chair, table, cabinet, or bed direction could change the room's balance while keeping the original photo available for comparison."
         },
         {
-          "title": "When the photo cannot answer",
-          "body": "Heavy occlusion may conceal the area you want to evaluate. Retake the photo rather than relying on invented detail. For a result that looks wrong, [describe the photo conditions and expected result](/contact/) without attaching a private image unless you choose to share it."
+          "title": "Style discovery",
+          "body": "Use the style list to compare distinct material, color, lighting, and furnishing directions rather than relying on a single generic mood description."
+        },
+        {
+          "title": "Shared decisions",
+          "body": "A visual reference can make it easier to discuss preferences with family members, interior designers, or contractors before making a larger commitment."
+        }
+      ]
+    },
+    {
+      "id": "responsible-room-visualization",
+      "title": "Understand AI Room Design visual limits",
+      "body": "AI Room Design is a visual planning assistant, not a measurement service or a guarantee that a specific product will fit. Camera angle, lens distortion, hidden objects, lighting, and generated details can all affect what you see. Treat the image as one input in your decision process and verify dimensions, clearance, installation requirements, materials, and building constraints independently.",
+      "items": [
+        {
+          "title": "Use measurements for fit",
+          "body": "Measure the room, doorways, walkways, ceiling height, and product dimensions before buying or installing furniture."
+        },
+        {
+          "title": "Protect private information",
+          "body": "Upload photos you have permission to use and avoid showing personal documents, addresses, faces, or other sensitive details in the frame."
+        },
+        {
+          "title": "Review the original",
+          "body": "When a result looks surprising, return to the Before image and check whether the source photo already hid the detail you are evaluating."
         }
       ]
     },
     {
       "id": "back-to-tool",
-      "title": "Compare your room photo",
-      "body": "Return to the photo workspace to inspect the item in the room you have. For a kitchen-specific walkthrough, read the [kitchen photo comparison guide](/kitchen-photo-guide/)."
+      "title": "Try AI Room Design with your photo",
+      "body": "Return to the photo workspace and create a room comparison with the room type and design style that best match your project."
     }
   ],
   "faq": [],
@@ -103,6 +128,6 @@
     "@type": "SoftwareApplication",
     "name": "AI Room Design",
     "applicationCategory": "DesignApplication",
-    "description": "Free local comparison of one marked furniture item against its original room photo; no replacement image is generated."
+    "description": "AI Room Design helps users explore room photos with room-type and design-style context, then review a visual Before / After comparison for early furniture and interior planning."
   }
 }

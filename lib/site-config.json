@@ -1,6 +1,6 @@
 {
-  "title": "AI Room Design — Change One Piece of Furniture",
-  "description": "Compare one furniture change in your room photo while keeping the rest of the room in view.",
+  "title": "AI Room Design — Redesign Your Whole Room",
+  "description": "Explore a whole-room design direction from your room photo with selectable room types, design styles, and Before / After comparison.",
   "brandName": "AI Room Design",
   "domain": "ai-room-design.shipsite-preview.dev",
   "language": "en",
@@ -10,7 +10,7 @@
       "path": "/",
       "contentKey": "home",
       "title": "AI Room Design | Free Room Photo Comparison",
-      "description": "AI room design starts with your room photo. Compare one marked furniture item with the original for free on your device; actual replacement is not available yet.",
+      "description": "AI room design starts with your room photo. Choose a room type and design style, then generate a whole-room visual direction and compare it with the original.",
       "index": true,
       "canonical": "/",
       "navLabel": "Try the Tool",

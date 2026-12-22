@@ -3,9 +3,9 @@
   "index": true,
   "primary_keyword": "ai room design",
   "title": "AI Room Design | Free Room Photo Comparison",
-  "description": "AI Room Design helps you explore a room photo with practical visual guidance, room types, design styles, and a clear Before / After workflow before you make a furniture or layout decision.",
-  "h1": "AI Room Design for One Furniture Change",
-  "heroText": "Use AI Room Design to turn a real room photo into a more useful planning conversation. Upload a clear image, choose the room type and design style that match your space, then review a Before / After comparison while keeping the original photo as your reference.",
+  "description": "AI Room Design turns a real room photo into a whole-room visual direction with room types, design styles, and a clear Before / After workflow before you make a furniture, layout, or renovation decision.",
+  "h1": "AI Room Design for Your Whole Room",
+  "heroText": "Use AI Room Design to explore a complete room direction from a real photo. Upload a clear image, choose the room type and design style that match your space, then review a Before / After redesign while keeping the original photo as your reference.",
   "ctas": [
     {
       "label": "Compare my room photo",
@@ -81,7 +81,7 @@
     {
       "id": "design-use-cases",
       "title": "Use AI Room Design for early design decisions",
-      "body": "AI Room Design can support several early-stage conversations: comparing a warmer or cooler palette, exploring a more minimal arrangement, discussing a furniture replacement, or preparing a starting point for a designer consultation. The value is in making an idea visible enough to discuss, not in presenting a generated image as a guaranteed construction result.",
+      "body": "AI Room Design can support several early-stage conversations: comparing a warmer or cooler palette, exploring a more minimal arrangement, discussing a furniture replacement, or preparing a starting point for a designer consultation. The value is in making a whole-room idea visible enough to discuss, not in presenting a generated image as a guaranteed construction result.",
       "items": [
         {
           "title": "Furniture replacement",

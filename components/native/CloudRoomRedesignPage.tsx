@@ -167,7 +167,7 @@ export function CloudRoomRedesignPage({ config, route, embedded = false }: { con
       <div className="cloud-room-notice" role="note"><strong>Cloud processing disclosure</strong><span>This is not the private browser tool. A cleaned working copy leaves your device for cloud inference. Do not upload a room photo unless you have permission to process it.</span></div>
     </>}
     <section className="cloud-room-card">
-      <div className="cloud-room-upload" data-has-photo={preview ? "yes" : "no"}>
+      <div className="cloud-room-upload" data-has-photo={preview ? "yes" : "no"} role="button" tabIndex={0} aria-label={preview ? "Replace room photo" : "Upload a room photo"} onClick={event => { if ((event.target as HTMLElement).closest("label,button,input")) return; galleryRef.current?.click(); }} onKeyDown={event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); galleryRef.current?.click(); } }}>
         {preview ? <img src={preview} alt="Prepared room photo preview" /> : <div className="cloud-room-empty"><strong>Upload a room photo</strong><span>JPG, PNG or WebP · max 12 MB · camera or photo library supported</span></div>}
         <input id="cloud-room-gallery-input" ref={galleryRef} type="file" accept="image/jpeg,image/png,image/webp" onChange={event => { void choose(event.currentTarget.files?.[0]); }} />
         <input id="cloud-room-camera-input" ref={cameraRef} type="file" accept="image/jpeg,image/png,image/webp" capture="environment" onChange={event => { void choose(event.currentTarget.files?.[0]); }} />

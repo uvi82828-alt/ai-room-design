@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "rooms": [
+    {
+      "id": "Living Room",
+      "name": "Living Room",
+      "description": "Shared lounge for seating, conversation, and daily relaxation.",
+      "prompt": "Preserve windows, doors, openings, ceiling, camera, and structural layout. Keep a functional seating conversation zone, a clear circulation path, and realistic living-room scale.",
+      "category": "room",
+      "sort": 1,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Bedroom",
+      "name": "Bedroom",
+      "description": "Private sleeping and rest space.",
+      "prompt": "Preserve room shell, windows, doors, and viewpoint. Keep a correctly scaled bed, usable bedside clearance, wardrobe/storage where present, and a calm sleeping layout.",
+      "category": "room",
+      "sort": 2,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Kitchen",
+      "name": "Kitchen",
+      "description": "Food preparation, storage, and cooking space.",
+      "prompt": "Preserve the existing kitchen footprint, cabinets, counters, sink, cooktop, hood, appliances, plumbing points, windows, doors, and circulation. Do not relocate fixed utilities; update only plausible finishes, fronts, hardware, lighting, and movable decor.",
+      "category": "room",
+      "sort": 3,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Dining Room",
+      "name": "Dining Room",
+      "description": "Dedicated eating and gathering space.",
+      "prompt": "Preserve room shell, openings, windows, and viewpoint. Keep a correctly scaled dining table, chairs with pull-out clearance, practical lighting, and clear circulation to adjacent spaces.",
+      "category": "room",
+      "sort": 4,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Bathroom",
+      "name": "Bathroom",
+      "description": "Wet room for bathing, washing, and personal care.",
+      "prompt": "Preserve the existing bathroom footprint, plumbing fixtures, toilet, sink, shower or tub, vanity, door swing, windows, ventilation, and utility locations. Do not turn it into another room or relocate fixed plumbing; update finishes, hardware, storage, mirrors, and lighting plausibly.",
+      "category": "room",
+      "sort": 5,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Home Office",
+      "name": "Home Office",
+      "description": "Focused work and study space.",
+      "prompt": "Preserve windows, doors, built-ins, and room shell. Keep an ergonomic desk, task chair, believable cable-free workstation, storage, and a clear working path; do not add a bed or kitchen fixtures.",
+      "category": "room",
+      "sort": 6,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Kids' Room",
+      "name": "Kids' Room",
+      "description": "Flexible bedroom and play space for a child.",
+      "prompt": "Preserve the room shell, windows, doors, and viewpoint. Keep safe child-scale furniture, a bed, storage, a play/study zone, clear floor circulation, and no hazardous sharp or impossible objects.",
+      "category": "room",
+      "sort": 7,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Nursery",
+      "name": "Nursery",
+      "description": "Quiet infant care and sleeping space.",
+      "prompt": "Preserve the room shell, windows, doors, and viewpoint. Keep a safe crib, changing/storage area, soft seating, clear caregiver circulation, and realistic nursery proportions; do not add unsafe loose structures.",
+      "category": "room",
+      "sort": 8,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Entryway",
+      "name": "Entryway",
+      "description": "Arrival, storage, and transition zone.",
+      "prompt": "Preserve doors, openings, walls, and viewpoint. Keep a practical console or bench, coat/shoe storage, mirror, lighting, and an unobstructed path through the entry; do not make it a living room.",
+      "category": "room",
+      "sort": 9,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Studio Apartment",
+      "name": "Studio Apartment",
+      "description": "Compact combined living, sleeping, cooking, and dining home.",
+      "prompt": "Preserve the open-plan shell, windows, doors, kitchen fixtures, and viewpoint. Maintain believable zoning for sleeping, living, dining, and cooking with compact furniture and clear circulation; do not add walls that change the structure.",
+      "category": "room",
+      "sort": 10,
+      "enabled": true,
+      "preview": ""
+    }
+  ],
+  "styles": [
+    {
+      "id": "Warm Minimal",
+      "name": "Warm Minimal",
+      "description": "Soft, calm minimalism with tactile warmth.",
+      "prompt": "Use warm ivory, sand, oat, and muted clay; simple rounded furniture; oak, linen, wool, plaster, and matte ceramic; diffuse warm 2700–3000K lighting; quiet plaster walls and light natural flooring; sparse handcrafted decor; serene and livable.",
+      "avoid": "Avoid stark white, glossy chrome, cold blue light, maximal clutter, ornate classical details, and industrial raw metal.",
+      "category": "style",
+      "sort": 1,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Japandi",
+      "name": "Japandi",
+      "description": "Japanese restraint balanced with Scandinavian comfort.",
+      "prompt": "Use warm white, mushroom, charcoal accents, and natural wood; low-profile clean-lined furniture; oak, ash, linen, paper, bamboo, and stone; soft layered daylight and warm lantern lighting; limewash or smooth matte walls and pale timber floors; ikebana-like branches and restrained ceramics; quiet, balanced, purposeful.",
+      "avoid": "Avoid heavy ornament, bright primary colors, glossy luxury finishes, visual clutter, and rustic farmhouse signs.",
+      "category": "style",
+      "sort": 2,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Soft Contemporary",
+      "name": "Soft Contemporary",
+      "description": "Refined contemporary design softened by tactile materials.",
+      "prompt": "Use greige, cream, taupe, muted charcoal, and one restrained accent; sculptural but comfortable furniture; boucle, walnut, travertine, brushed metal, and glass; layered architectural lighting at 3000K; smooth painted walls and large-format stone or timber floors; curated art and minimal accessories; polished but relaxed.",
+      "avoid": "Avoid cartoon futurism, excessive neon, farmhouse rusticity, overstuffed traditional furniture, and flat color-only changes.",
+      "category": "style",
+      "sort": 3,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Natural Modern",
+      "name": "Natural Modern",
+      "description": "Modern geometry grounded in organic materials and greenery.",
+      "prompt": "Use warm white, olive, sand, walnut, and black accents; clean contemporary furniture with organic curves; timber, stone, leather, linen, rattan, and plaster; bright natural light plus warm indirect lighting; textured plaster walls and natural stone or wood floors; large plants and crafted objects; fresh, grounded, architectural.",
+      "avoid": "Avoid artificial tropical clutter, glossy all-white interiors, ornate antiques, neon accents, and excessive pattern.",
+      "category": "style",
+      "sort": 4,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Modern",
+      "name": "Modern",
+      "description": "Clear contemporary forms with practical visual clarity.",
+      "prompt": "Use white, charcoal, warm gray, and one controlled saturated accent; streamlined geometric furniture; glass, steel, wood, leather, and engineered stone; balanced daylight with recessed and pendant lighting; smooth painted walls and clean wood, concrete, or large-format tile floors; limited graphic art and functional decor; confident and current.",
+      "avoid": "Avoid period-specific ornament, bohemian layering, distressed farmhouse finishes, and random mixed motifs.",
+      "category": "style",
+      "sort": 5,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Minimalist",
+      "name": "Minimalist",
+      "description": "Essential forms, open space, and disciplined simplicity.",
+      "prompt": "Use white, soft gray, beige, and black accents; sparse low-profile furniture with crisp silhouettes; concrete, glass, pale wood, steel, and smooth textiles; bright even daylight with discreet architectural lighting; seamless matte walls and uninterrupted flooring; very few intentional objects; calm and spacious.",
+      "avoid": "Avoid warm clutter, excessive cushions, decorative collections, ornate trim, and busy patterns.",
+      "category": "style",
+      "sort": 6,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Scandinavian",
+      "name": "Scandinavian",
+      "description": "Bright, welcoming Nordic practicality.",
+      "prompt": "Use white, pale gray, birch, muted blue, and soft green; functional rounded furniture; light timber, wool, cotton, leather, and ceramic; abundant daylight with warm pendants; white walls and pale wood floors; simple plants, textiles, and practical art; airy, friendly, comfortable.",
+      "avoid": "Avoid dark moody palettes, glossy luxury, heavy industrial steel, ornate classical furniture, and tropical excess.",
+      "category": "style",
+      "sort": 7,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Wabi-Sabi",
+      "name": "Wabi-Sabi",
+      "description": "Quiet appreciation of imperfection, patina, and natural restraint.",
+      "prompt": "Use chalk, mushroom, umber, charcoal, and faded earth tones; humble low furniture with irregular organic silhouettes; raw wood, handmade clay, stone, linen, and aged plaster; gentle directional daylight and warm low lighting; textured limewash walls and worn wood or stone floors; a few imperfect vessels and branches; contemplative and authentic.",
+      "avoid": "Avoid pristine showroom symmetry, bright saturated colors, glossy surfaces, mass-produced matching sets, and excessive decoration.",
+      "category": "style",
+      "sort": 8,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Coastal",
+      "name": "Coastal",
+      "description": "Light, relaxed seaside atmosphere without themed kitsch.",
+      "prompt": "Use sun-washed white, sand, pale blue, sea glass, and driftwood; comfortable slipcovered and woven furniture; linen, rattan, light oak, cotton, and matte ceramic; bright daylight with soft warm evening lamps; white textured walls and pale timber or natural stone floors; restrained shells, woven baskets, and coastal art; breezy and restorative.",
+      "avoid": "Avoid nautical anchors, rope everywhere, dark navy overload, plastic beach decor, and literal resort theming.",
+      "category": "style",
+      "sort": 9,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Tropical",
+      "name": "Tropical",
+      "description": "Lush, climate-aware indoor-outdoor energy.",
+      "prompt": "Use warm white, leaf green, terracotta, ochre, and deep teak; relaxed substantial furniture with woven silhouettes; rattan, teak, cane, linen, stone, and terracotta; bright filtered daylight with warm ambient lamps; limewash or textured walls and terracotta, stone, or timber floors; abundant real-looking foliage and handmade accents; vibrant, humid, welcoming.",
+      "avoid": "Avoid sparse Nordic minimalism, frozen winter palettes, fake plastic plants, excessive jungle clutter, and incompatible ornate European styling.",
+      "category": "style",
+      "sort": 10,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Industrial",
+      "name": "Industrial",
+      "description": "Practical urban character with honest construction materials.",
+      "prompt": "Use charcoal, concrete gray, rust, walnut, and black; sturdy simple furniture with metal frames; steel, exposed brick, concrete, reclaimed wood, leather, and mesh; directional track and pendant lighting with warm bulbs; exposed or matte walls and concrete, brick, or dark wood floors; restrained utilitarian art and objects; raw, functional, urban.",
+      "avoid": "Avoid delicate pastel cottage decor, glossy glam finishes, excessive floral patterns, fake exposed pipes, and unsafe construction changes.",
+      "category": "style",
+      "sort": 11,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Bohemian",
+      "name": "Bohemian",
+      "description": "Collected, expressive, layered global-inspired comfort.",
+      "prompt": "Use terracotta, saffron, teal, berry, cream, and earthy neutrals; relaxed low seating and mixed vintage silhouettes; rattan, carved wood, wool, cotton, velvet, and woven textiles; warm pools of lamp and pendant light; textured or painted walls and patterned tile or wood floors; layered rugs, plants, baskets, art, and crafts; creative and personal.",
+      "avoid": "Avoid sterile minimalism, a single-color filter, identical furniture sets, empty walls, and culturally insensitive literal props.",
+      "category": "style",
+      "sort": 12,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Mid-Century Modern",
+      "name": "Mid-Century Modern",
+      "description": "Clean 1950s–60s modernism with functional elegance.",
+      "prompt": "Use walnut, teak, olive, mustard, rust, cream, and charcoal; tapered-leg and molded furniture with simple geometry; walnut, leather, wool, brass, glass, and ceramic; globe pendants and warm indirect light; warm painted walls and timber, terrazzo, or subtle geometric floors; period-appropriate art and plants; optimistic and composed.",
+      "avoid": "Avoid Victorian ornament, farmhouse distressing, futuristic neon, excessive tufting, and generic contemporary office furniture.",
+      "category": "style",
+      "sort": 13,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Retro",
+      "name": "Retro",
+      "description": "Playful period-inspired color and form with contemporary usability.",
+      "prompt": "Use avocado, ochre, orange, powder blue, cream, and walnut in controlled blocks; rounded statement furniture and vintage-inspired forms; laminate, chrome, vinyl, wood, wool, and colored glass; warm globe and pendant lighting; painted or subtly patterned walls and terrazzo, tile, or wood floors; graphic art and a few era cues; lively and nostalgic.",
+      "avoid": "Avoid random decade mixing, excessive plastic, kitsch overload, black-and-white-only palettes, and anachronistic tech clutter.",
+      "category": "style",
+      "sort": 14,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Art Deco",
+      "name": "Art Deco",
+      "description": "Geometric glamour, symmetry, and crafted luxury.",
+      "prompt": "Use jewel tones with black, cream, and brass; symmetrical sculptural furniture; velvet, lacquer, marble, brass, glass, and polished wood; dramatic layered sconces and pendants at warm color temperature; paneled or subtly geometric walls and marble, parquet, or patterned floors; fan, sunburst, and abstract geometric decor; elegant and theatrical.",
+      "avoid": "Avoid rustic roughness, casual beach decor, cheap-looking plastic, random asymmetry, and excessive modern industrial elements.",
+      "category": "style",
+      "sort": 15,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Luxury",
+      "name": "Luxury",
+      "description": "High-end hospitality-like comfort with controlled sophistication.",
+      "prompt": "Use ivory, taupe, deep brown, black, and restrained brass; generously scaled tailored furniture; marble, walnut, velvet, leather, silk-like textiles, and brushed metal; layered architectural and accent lighting; refined plaster, paneling, or stone walls and premium wood, stone, or large-format floors; curated art and a few statement objects; calm, sumptuous, finished.",
+      "avoid": "Avoid clutter, fake gold overload, ornate palace excess, cheap glossy plastic, and exaggerated oversized furniture.",
+      "category": "style",
+      "sort": 16,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Traditional",
+      "name": "Traditional",
+      "description": "Timeless proportion, symmetry, and familiar residential comfort.",
+      "prompt": "Use cream, warm beige, navy, forest green, and mahogany; balanced upholstered and wood furniture with classic proportions; wood, wool, linen, leather, brass, and stone; warm layered lamps and traditional fixtures; painted or panelled walls and hardwood, stone, or patterned floors; framed art, books, rugs, and restrained antiques; welcoming and enduring.",
+      "avoid": "Avoid ultra-minimal emptiness, futuristic forms, neon colors, random mismatched eras, and excessive faux antiquing.",
+      "category": "style",
+      "sort": 17,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "French Country",
+      "name": "French Country",
+      "description": "Relaxed provincial elegance with lived-in texture.",
+      "prompt": "Use chalk white, cream, sage, dusty blue, terracotta, and natural wood; painted and softly curved furniture; linen, cotton, aged wood, stone, ceramic, and wrought iron; warm daylight and simple pendants or sconces; plaster or lightly patterned walls and stone, terracotta, or distressed wood floors; pottery, florals, baskets, and restrained vintage pieces; soft and hospitable.",
+      "avoid": "Avoid Parisian high gloss, heavy gothic ornament, modern industrial steel, cartoon farmhouse props, and excessive distressed surfaces.",
+      "category": "style",
+      "sort": 18,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Modern Farmhouse",
+      "name": "Modern Farmhouse",
+      "description": "Crisp practical country comfort without excessive rustic theming.",
+      "prompt": "Use warm white, greige, black, muted sage, and natural wood; simple Shaker-inspired and comfortable furniture; oak, painted wood, linen, cotton, matte metal, and stone; abundant daylight with warm pendants and sconces; shiplap or smooth painted walls and oak, stone, or matte tile floors; woven baskets, simple ceramics, and restrained greenery; fresh, grounded, family-friendly.",
+      "avoid": "Avoid barn clichés, excessive signs, distressed-everything, ornate country clutter, and cold all-gray interiors.",
+      "category": "style",
+      "sort": 19,
+      "enabled": true,
+      "preview": ""
+    },
+    {
+      "id": "Mediterranean",
+      "name": "Mediterranean",
+      "description": "Sunlit old-world ease with earthy coastal warmth.",
+      "prompt": "Use sun-washed white, terracotta, ochre, olive, cobalt accents, and walnut; substantial relaxed furniture with arched or softened forms; plaster, terracotta, stone, linen, wood, and wrought iron; strong daylight with warm lanterns; limewashed or textured walls and terracotta, stone, or patterned tile floors; pottery, plants, woven pieces, and restrained regional craft; warm, open, grounded.",
+      "avoid": "Avoid nautical beach clichés, icy Scandinavian palettes, excessive ornate palace details, plastic decor, and dark heavy interiors.",
+      "category": "style",
+      "sort": 20,
+      "enabled": true,
+      "preview": ""
+    }
+  ],
+  "mobileDefaultStyleIds": [
+    "Modern",
+    "Japandi",
+    "Scandinavian",
+    "Minimalist",
+    "Luxury",
+    "Industrial",
+    "Bohemian",
+    "Modern Farmhouse"
+  ]
+}

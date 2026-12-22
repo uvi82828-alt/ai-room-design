@@ -1,0 +1,15 @@
+{
+  "title": "Cloud Room Redesign MVP | Development Test",
+  "description": "Protected development test page for Cloudflare AI room redesign. Not a production feature.",
+  "h1": "Cloud Room Redesign MVP",
+  "heroText": "A protected mobile-first test surface for server-side room redesign generation. This development page sends an authorized, privacy-preserving working copy to Cloudflare Workers AI.",
+  "ctas": [],
+  "sections": [],
+  "faq": [],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cloud Room Redesign MVP | Development Test",
+    "description": "Protected development test page for Cloudflare AI room redesign."
+  }
+}

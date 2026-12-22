@@ -122,6 +122,55 @@ function cloudRoomDailyBudget(env) {
 function cloudRoomRequiresAuth(env) {
   return String(env.CLOUD_ROOM_PUBLIC_TEST).toLowerCase() !== "true";
 }
+
+const AUTH_SESSION_COOKIE = "shipsite_session";
+const AUTH_HINT_COOKIE = "shipsite_session_hint";
+const AUTH_STATE_COOKIE = "shipsite_google_state";
+const AUTH_SESSION_TTL_SECONDS = 60 * 60 * 24 * 7;
+const AUTH_STATE_TTL_SECONDS = 10 * 60;
+const GOOGLE_AUTH_SCOPES = "openid email profile";
+function authRedirectUri(request) { return new URL("/api/auth/google/callback", request.url).toString(); }
+function authSecret(env) { return typeof env.AUTH_SESSION_SECRET === "string" && env.AUTH_SESSION_SECRET.length >= 32 ? env.AUTH_SESSION_SECRET : null; }
+function base64UrlBytes(bytes) { let binary = ""; for (const byte of bytes) binary += String.fromCharCode(byte); return btoa(binary).split("+").join("-").split("/").join("_").replace(/=+$/g, ""); }
+function base64UrlText(text) { return base64UrlBytes(new TextEncoder().encode(text)); }
+function decodeBase64UrlText(value) { const padded = value.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((value.length + 3) % 4); return new TextDecoder().decode(Uint8Array.from(atob(padded), char => char.charCodeAt(0))); }
+async function authSign(secret, value) { const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]); return base64UrlBytes(new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(value)))); }
+async function authVerify(secret, value, signature) { const expected = await authSign(secret, value); const a = new TextEncoder().encode(expected); const b = new TextEncoder().encode(signature); if (a.length !== b.length) return false; return crypto.subtle.timingSafeEqual ? crypto.subtle.timingSafeEqual(a, b) : expected === signature; }
+async function authSeal(env, payload) { const secret = authSecret(env); if (!secret) throw new Error("auth_session_secret_missing"); const body = base64UrlText(JSON.stringify(payload)); return `${body}.${await authSign(secret, body)}`; }
+async function authOpen(env, token) { const secret = authSecret(env); if (!secret || typeof token !== "string") return null; const [body, signature] = token.split("."); if (!body || !signature || !(await authVerify(secret, body, signature))) return null; try { const payload = JSON.parse(decodeBase64UrlText(body)); return payload?.exp > Math.floor(Date.now() / 1000) ? payload : null; } catch { return null; } }
+function authCookie(request, name) { const part = (request.headers.get("Cookie") || "").split(";").map(item => item.trim()).find(item => item.startsWith(`${name}=`)); return part ? decodeURIComponent(part.slice(name.length + 1)) : null; }
+function authCookieHeader(name, value, maxAge, httpOnly = true) { return `${name}=${encodeURIComponent(value)}; Path=/; Max-Age=${maxAge}; SameSite=Lax; Secure${httpOnly ? "; HttpOnly" : ""}`; }
+function authClearCookie(name, httpOnly = true) { return authCookieHeader(name, "", 0, httpOnly); }
+function authRedirectWithCookies(location, cookies) { const headers = new Headers({ Location: location, "Cache-Control": "no-store" }); for (const cookie of cookies) headers.append("Set-Cookie", cookie); return new Response(null, { status: 302, headers }); }
+function authSafeReturnTo(value) { return typeof value === "string" && value.startsWith("/") && !value.startsWith("//") && !value.includes("\\\\") ? value : "/"; }
+function authJson(body, status = 200) { return Response.json(body, { status, headers: { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" } }); }
+async function handleGoogleAuthStart(request, env) {
+  if (!env.GOOGLE_CLIENT_ID || !env.GOOGLE_CLIENT_SECRET || !authSecret(env)) return authJson({ error: "google_auth_not_configured" }, 409);
+  const url = new URL(request.url); const returnTo = authSafeReturnTo(url.searchParams.get("returnTo"));
+  const statePayload = { returnTo, nonce: crypto.randomUUID(), exp: Math.floor(Date.now() / 1000) + AUTH_STATE_TTL_SECONDS };
+  const stateBody = base64UrlText(JSON.stringify(statePayload)); const state = `${stateBody}.${await authSign(authSecret(env), stateBody)}`;
+  const authorize = new URL("https://accounts.google.com/o/oauth2/v2/auth");
+  authorize.search = new URLSearchParams({ client_id: env.GOOGLE_CLIENT_ID, redirect_uri: authRedirectUri(request), response_type: "code", scope: GOOGLE_AUTH_SCOPES, state, prompt: "select_account", access_type: "online" });
+  return new Response(null, { status: 302, headers: { Location: authorize.toString(), "Set-Cookie": authCookieHeader(AUTH_STATE_COOKIE, state, AUTH_STATE_TTL_SECONDS), "Cache-Control": "no-store" } });
+}
+async function handleGoogleAuthCallback(request, env) {
+  const url = new URL(request.url); const state = url.searchParams.get("state"); const code = url.searchParams.get("code");
+  if (url.searchParams.get("error")) return Response.redirect(new URL("/?auth=cancelled", request.url), 302);
+  const storedState = authCookie(request, AUTH_STATE_COOKIE); let stateData = null;
+  if (storedState && state && storedState === state) { try { const [body, signature] = state.split("."); if (body && signature && await authVerify(authSecret(env), body, signature)) { const parsed = JSON.parse(decodeBase64UrlText(body)); if (parsed.exp > Math.floor(Date.now() / 1000)) stateData = parsed; } } catch { /* invalid state */ } }
+  if (!stateData || !code) return new Response("Invalid Google sign-in state.", { status: 400, headers: { "Cache-Control": "no-store", "Set-Cookie": authClearCookie(AUTH_STATE_COOKIE) } });
+  const tokenResponse = await fetch("https://oauth2.googleapis.com/token", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", Accept: "application/json" }, body: new URLSearchParams({ code, client_id: env.GOOGLE_CLIENT_ID, client_secret: env.GOOGLE_CLIENT_SECRET, redirect_uri: authRedirectUri(request), grant_type: "authorization_code" }) });
+  const tokens = await tokenResponse.json().catch(() => ({})); if (!tokenResponse.ok || typeof tokens.access_token !== "string") return new Response("Google sign-in could not be completed.", { status: 502, headers: { "Cache-Control": "no-store" } });
+  const profileResponse = await fetch("https://openidconnect.googleapis.com/v1/userinfo", { headers: { Authorization: `Bearer ${tokens.access_token}`, Accept: "application/json" } });
+  const profile = await profileResponse.json().catch(() => ({})); if (!profileResponse.ok || typeof profile.email !== "string" || profile.email_verified === false) return new Response("Google did not return a verified email.", { status: 502, headers: { "Cache-Control": "no-store" } });
+  const session = await authSeal(env, { sub: typeof profile.sub === "string" ? profile.sub : null, email: profile.email.slice(0, 320), name: typeof profile.name === "string" ? profile.name.slice(0, 160) : null, picture: typeof profile.picture === "string" && profile.picture.startsWith("https://") ? profile.picture.slice(0, 1000) : null, exp: Math.floor(Date.now() / 1000) + AUTH_SESSION_TTL_SECONDS });
+  return authRedirectWithCookies(new URL(stateData.returnTo, request.url).toString(), [authCookieHeader(AUTH_SESSION_COOKIE, session, AUTH_SESSION_TTL_SECONDS), authCookieHeader(AUTH_HINT_COOKIE, "1", AUTH_SESSION_TTL_SECONDS, false), authClearCookie(AUTH_STATE_COOKIE)]);
+}
+async function handleAuthMe(request, env) {
+  const session = await authOpen(env, authCookie(request, AUTH_SESSION_COOKIE));
+  if (!session?.email) return authJson({ error: "not_signed_in" }, 401);
+  return authJson({ signedIn: true, user: { email: session.email, name: session.name, picture: session.picture }, plan: "free", subscription: false });
+}
 const CLOUD_ROOM_ROOMS = new Set(cloudRoomOptions.rooms.filter(item => item.enabled).map(item => item.id));
 const CLOUD_ROOM_STYLES = new Set(cloudRoomOptions.styles.filter(item => item.enabled).map(item => item.id));
 function cloudRoomPrompt(roomId, styleId) {
@@ -237,11 +286,11 @@ export default {
     if (path === '/api/cloud-room-redesign') return handleCloudRoomRedesign(request, env);
     if (path.startsWith('/api/')) {
       const json = (body, status = 200) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
-      if (path === '/api/auth/config' && request.method === 'GET') return json({sign_in_ready: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET)});
-      if (path === '/api/auth/google/start' && request.method === 'GET') {
-        if (!env.GOOGLE_CLIENT_ID || !env.GOOGLE_CLIENT_SECRET) return request.headers.get('Accept')?.includes('text/html') ? Response.redirect(new URL('/contact/', request.url), 302) : json({error:'google_auth_not_configured'},409);
-        return json({error:'google_auth_not_configured'},409);
-      }
+      if (path === '/api/auth/config' && request.method === 'GET') return authJson({sign_in_ready: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && authSecret(env))});
+      if (path === '/api/auth/google/start' && request.method === 'GET') return handleGoogleAuthStart(request, env).catch(error => authJson({ error: 'google_auth_start_failed', detail: String(error?.message ?? 'unknown').slice(0, 160) }, 500));
+      if (path === '/api/auth/google/callback' && request.method === 'GET') return handleGoogleAuthCallback(request, env).catch(error => authJson({ error: 'google_auth_callback_failed', detail: String(error?.message ?? 'unknown').slice(0, 160) }, 500));
+      if (path === '/api/auth/me' && request.method === 'GET') return handleAuthMe(request, env);
+      if (path === '/api/auth/logout' && request.method === 'POST') { const headers = new Headers({ 'Cache-Control': 'no-store' }); for (const cookie of [authClearCookie(AUTH_SESSION_COOKIE), authClearCookie(AUTH_HINT_COOKIE, false), authClearCookie(AUTH_STATE_COOKIE)]) headers.append('Set-Cookie', cookie); return new Response(null, { status: 204, headers }); }
       if (path === '/api/pay/plan' && request.method === 'GET') return json({plan:'free', remaining:0, plans:[]});
       if (path === '/api/pay/status' && request.method === 'GET') return json({keysBound:false,mode:'test'});
       if (path === '/api/generations' && request.method === 'POST') return json({error:'sign_in_required',detail:'Sign in is required before requesting a replacement.'},401);

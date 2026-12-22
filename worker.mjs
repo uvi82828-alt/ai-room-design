@@ -125,6 +125,12 @@ export default {
       if (path === '/api/pay/plan' && request.method === 'GET') return json({plan:'free', remaining:0, plans:[]});
       if (path === '/api/pay/checkout' && request.method === 'GET' && request.headers.get('Sec-Fetch-Mode') === 'navigate' && request.headers.get('Accept')?.includes('text/html')) return Response.redirect(new URL('/pricing/', request.url), 302);
       if (path === '/api/pay/status' && request.method === 'GET') return json({keysBound:false,mode:'test'});
+      // Credit operations remain unavailable until a verified payment provider,
+      // session-to-account identity contract, and generation service are wired.
+      // Never accept client-supplied identity or payment outcomes as authority.
+      if (path === '/api/pay/webhook' && request.method === 'POST') return json({error:'payment_webhook_not_configured'},503);
+      if (path === '/api/pay/balance' && request.method === 'GET') return json({error:'authenticated_credit_account_unavailable'},503);
+      if (path === '/api/pay/transactions' && request.method === 'GET') return json({error:'authenticated_credit_account_unavailable'},503);
       if (path === '/api/generations' && request.method === 'POST') return json({error:'sign_in_required',detail:'Sign in is required before requesting a replacement.'},401);
       if (path === '/api/_site/events' && request.method === 'POST') {
         let data;
